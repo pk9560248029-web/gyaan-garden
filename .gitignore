@@ -1,0 +1,10 @@
+# Python cache only; all code and files are tracked.
+__pycache__/
+
+# Product PDFs (paid pack + free sample) stay on this computer only (not on GitHub)
+03_Products/**/Final_PDFs/*.pdf
+03_Products/**/Final_PDFs/*.zip
+03_Products/Freebies/*.pdf
+
+# Other sellers' listing images: reference only, never on GitHub (copyright)
+02_Marketing/Reference/Competitor_Listings/
