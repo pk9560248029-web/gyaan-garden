@@ -7,6 +7,11 @@
 | `Source/make_scenes.py` | Draws the 6 scenes (HTML → PNG) from the repo's listing images, logo, fonts and illustrations |
 | `Source/make_music.py` | Makes `music.wav` (no licensed music) |
 | `Source/render.sh` | Zoom + fades per scene, joins them, adds sound |
+| `gg-ig-reel-prewriting-hindi-1080x1920-v1.mp4` | **Hindi ad reel** v1: 34.5 s, 1080×1920, no sound (record your own Hindi voice on top) |
+| `gg-ig-reel-prewriting-hindi-voice-1080x1920-v2.mp4` | Hindi ad reel v2: same video with an AI Hindi voice (Kokoro-82M, voice "hf_beta", Apache 2.0, logged in the licence tracker) |
+| `Hindi_Voiceover_Script.md` | Scene-by-scene Hindi script for the ad reel |
+| `Source/make_reel.py` | Builds the Hindi ad reel frames and video from real v4 page renders (with the PREVIEW mark) |
+| `Source/make_voice_kokoro.py` + `Source/voice_lines_hi.txt` | Makes the Hindi AI voice lines with Kokoro (model files downloaded separately, not in the repo) |
 
 Rebuild (needs Python with Playwright + Chromium, Pillow, numpy, and ffmpeg):
 ```
@@ -27,7 +32,7 @@ bash    Source/render.sh      /tmp/reel
 
 Rules: 9:16, text inside the top 80% (Instagram's caption covers the bottom), no child photos, no licensed music.
 
-## Voiceover (record your own voice; there is no text-to-speech in the build)
+## Voiceover for the 22.5 s reel (record your own voice; the Hindi ad reel v2 has an AI voice, see above)
 Speak warmly, one line per scene, ~20 s in total. If it runs long, drop "Hi parents!"/"Namaste parents!" or shorten the last line.
 
 ### English

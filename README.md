@@ -40,7 +40,8 @@ Older versions (Brand Guidelines v3.2–v3.4, Product Guide v1–v1.2, original 
   Website/<product>/                Website product images + Listing_Text.md (Instamojo)
   Website/Instamojo_Store/          Store setup record, page texts, kids theme script (Store → Scripts)
   Instagram/                        Instagram_Guide.md (profile, captions, posting order) + Ads_Guide.md (ad log, rules)
-  Video/<product>_Reel/             Reels: MP4s, build scripts, English + Hindi voiceover scripts
+  Instagram/<product>/              Ad images (feed 1080×1350 + story 1080×1920), Instagram_Ad_Copy.md, Source/
+  Video/<product>_Reel/             All reels for a product (organic + Hindi ad reels): MP4s, Source/ scripts, voiceover scripts
   Freebie_and_Email_List.md         Giving away free samples, email list rules
   Product_Mockups/                  General mockup templates (shared by all products), see README
   Reference/Competitor_Listings/    Other sellers' images: reference only, never on GitHub
