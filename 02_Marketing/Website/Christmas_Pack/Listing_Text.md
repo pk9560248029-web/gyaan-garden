@@ -1,17 +1,20 @@
 # Christmas Activity Pack: website (Instamojo) listing text
 
-Draft, 5 Dec 2026. Not listed yet.
+**Live on Instamojo since 5 Dec 2026.**
+Live page: https://gyaangarden.myinstamojo.com/product/christmas-activity-pack-toddlers-age-2/
+Admin: Instamojo → Products → product 7665680
 
 ## Product settings
 | Field | Value |
 |---|---|
 | Type | Digital File |
 | File to upload | `gg-christmas-activity-pack-v1.zip` (A4 + US Letter PDFs) |
-| Selling price | **₹79** suggested (Pricing Guide: small packs of 10–20 pages are ₹49–₹79; this one has 22 pages). Pankaj to confirm. |
+| Selling price | **₹79** (confirmed by Pankaj, 5 Dec 2026) |
 | MRP | Do not show a crossed-out MRP unless the pack really sold at that price |
 | Quantity | Unlimited |
 | Images | 7 listing images in order 01 → 07 (`02_Marketing/Website/Christmas_Pack/`, JPG) |
-| Category | Seasonal · Christmas (to create) |
+| Category | Seasonal · Christmas (not created yet; optional while the store has few products) |
+| Active on store / Featured | ON / ON |
 
 ## SEO (Instamojo → product → SEO / Advanced)
 | Field | Value |
