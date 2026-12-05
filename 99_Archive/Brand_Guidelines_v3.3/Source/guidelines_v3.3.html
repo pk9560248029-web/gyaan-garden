@@ -1,0 +1,515 @@
+<!doctype html>
+<!--
+  NOTE (3 Dec 2026): The MASTER INSTRUCTION (01_Brand/Brand_Guidelines/Gyaan_Garden_Master_PDF_Instruction.md)
+  has the highest priority. Its palette OVERRIDES the colours in this guide for new products:
+    Deep Green #2F5D3A (replaces #18552E) · Mustard #D9A441 (replaces #FFC928) · Cream #F5EFE0 (replaces #FFFDF5)
+    White #FFFFFF · Black #000000
+  Text colour rule still applies: text only in Deep Green, Black or grey; never in Mustard (2.2 : 1 on white).
+  The logo artwork itself is not recoloured.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gyaan Garden — Brand Guidelines v3.3</title>
+<style>
+  @font-face { font-family: "Baloo 2"; src: url("../../Fonts/Baloo2-Variable.ttf") format("truetype"); font-weight: 400 800; }
+  @font-face { font-family: "Nunito"; src: url("../../Fonts/Nunito-Variable.ttf") format("truetype"); font-weight: 200 1000; }
+  @font-face { font-family: "Andika"; src: url("../../Fonts/Andika-Regular.ttf") format("truetype"); font-weight: 400; }
+  @font-face { font-family: "Andika"; src: url("../../Fonts/Andika-Bold.ttf") format("truetype"); font-weight: 700; }
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: "Nunito", sans-serif; color: #333; font-size: 10.5pt; line-height: 1.5;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 210mm; height: 297mm; padding: 16mm 19mm 20mm; position: relative; overflow: hidden;
+          page-break-after: always; break-after: page; }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+  .hdr { display: flex; justify-content: space-between; font-size: 8pt; letter-spacing: .3px;
+         border-bottom: 1px solid #DDE8D5; padding-bottom: 6px; margin-bottom: 8mm; }
+  .hdr b { color: #18552E; font-family: "Baloo 2"; font-weight: 800; letter-spacing: .6px; }
+  .hdr span { color: #6B6B6B; }
+  .ftr { position: absolute; left: 19mm; right: 19mm; bottom: 10mm; display: flex; justify-content: space-between;
+         font-size: 8pt; color: #6B6B6B; border-top: 1px solid #DDE8D5; padding-top: 6px; }
+  h1 { font-family: "Baloo 2"; font-weight: 800; color: #18552E; font-size: 26pt; line-height: 1.1; margin: 0 0 8px; }
+  h2 { font-family: "Baloo 2"; font-weight: 700; color: #18552E; font-size: 14pt; line-height: 1.2; margin: 14px 0 5px; }
+  h2::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #78B82A;
+               margin-right: 7px; vertical-align: middle; position: relative; top: -2px; }
+  p { margin: 0 0 7px; }
+  ul { margin: 0; padding: 0; list-style: none; }
+  ul li { padding-left: 12px; position: relative; margin-bottom: 2px; }
+  ul li::before { content: "•"; color: #78B82A; font-weight: 900; position: absolute; left: 0; }
+  table { width: 100%; border-collapse: collapse; margin: 5px 0 4px; font-size: 9.8pt; }
+  td, th { border: 1px solid #DDE8D5; padding: 6px 10px; text-align: left; vertical-align: top; }
+  th { background: #F0F6EA; color: #18552E; font-weight: 800; }
+  td.k { background: #F0F6EA; font-weight: 700; color: #18552E; width: 34%; }
+  .box { background: #F0F6EA; border: 1px solid #DDE8D5; border-radius: 8px; padding: 10px 14px; margin: 9px 0; }
+  .warn { background: #FFFDF5; border: 1.5px solid #FFC928; border-radius: 8px; padding: 9px 14px; margin: 9px 0; }
+  .new { display: inline-block; background: #FFC928; color: #18552E; font-size: 7pt; font-weight: 800; line-height: 1.5;
+         border-radius: 4px; padding: 0 5px; margin-left: 6px; vertical-align: middle; font-family: "Nunito"; }
+  h1 .new, h2 .new { font-size: 8pt; }
+  .small { font-size: 8.5pt; color: #6B6B6B; }
+  .cap { font-size: 8.5pt; color: #6B6B6B; margin-top: 2px; }
+  .ok { color: #18552E; font-weight: 800; }
+  .no { color: #B3261E; font-weight: 800; }
+  /* cover */
+  .cover { text-align: center; padding-top: 28mm; }
+  .cover img.logo { width: 165mm; }
+  .cover h1 { font-size: 38pt; margin: 14mm 0 0; }
+  .cover .tag { color: #18552E; font-style: italic; font-weight: 500; font-size: 15pt; }
+  .cover .box { text-align: left; margin: 10mm 6mm 0; }
+  .cover .meta { margin-top: 12mm; font-size: 9.5pt; color: #6B6B6B; }
+  .cover .web { margin-top: 6px; font-family: "Baloo 2"; font-size: 14pt; color: #18552E; font-weight: 800; }
+  /* colours */
+  .sw { width: 26mm; height: 13mm; border: 1px solid #DDE8D5; border-radius: 4px; }
+  .sws { width: 16mm; height: 9mm; border: 1px solid #DDE8D5; border-radius: 3px; }
+  .bal { display: flex; height: 12mm; font-size: 9.5pt; margin-top: 6px; border: 1px solid #DDE8D5; border-radius: 6px; overflow: hidden; font-weight: 700; }
+  .bal div { display: flex; align-items: center; justify-content: center; }
+  .demo { display: flex; gap: 4mm; margin-top: 4px; }
+  .demo div { flex: 1; border: 1px solid #DDE8D5; border-radius: 6px; padding: 6px 8px; font-weight: 800; font-size: 11pt; text-align: center; }
+  .demo .lbl { display: block; font-size: 7.5pt; font-weight: 700; margin-top: 2px; }
+  /* logo */
+  .cs { position: relative; display: inline-block; padding: 7mm; border: 1.5px dashed #78B82A; background:
+        repeating-linear-gradient(45deg, #F0F6EA 0 4px, #FFFFFF 4px 8px); }
+  .cs img { display: block; width: 62mm; background: #fff; }
+  .cs .x { position: absolute; font-size: 8pt; color: #18552E; font-weight: 800; }
+  .sizes { display: flex; align-items: flex-end; gap: 7mm; }
+  .sizes div { text-align: center; font-size: 8pt; color: #6B6B6B; }
+  /* type */
+  .spec { border: 1px solid #DDE8D5; border-radius: 8px; padding: 8px 12px; margin: 6px 0; display: flex; gap: 10px; align-items: center; }
+  .spec .s { flex: 1.3; font-size: 18pt; color: #18552E; line-height: 1.25; }
+  .spec .d { flex: 1; font-size: 8.8pt; color: #555; }
+  .hi { font-family: "Baloo 2"; }
+  /* illustrations */
+  .ill { display: flex; gap: 5mm; justify-content: space-between; margin: 4px 0; }
+  .ill figure { margin: 0; flex: 1; text-align: center; border: 1px solid #DDE8D5; border-radius: 8px; padding: 6px 4px 4px; }
+  .ill svg { width: 24mm; height: 24mm; }
+  .ill figcaption { font-family: "Andika"; font-size: 12pt; color: #222; }
+  .pal { display: flex; flex-wrap: wrap; gap: 3mm; margin-top: 4px; }
+  .pal div { font-size: 7.5pt; color: #555; text-align: center; width: 18mm; }
+  .pal span { display: block; height: 8mm; border-radius: 4px; border: 1px solid #DDE8D5; margin-bottom: 2px; }
+  .two { display: flex; gap: 6mm; }
+  .two > div { flex: 1; }
+  .check li { background: #FFFDF5; border: 1px solid #F1E9C8; padding: 2px 10px 2px 22px; margin-bottom: -1px; }
+  .check li::before { content: "☐"; color: #18552E; left: 7px; font-weight: 400; }
+  .contact td.k { width: 26%; }
+</style>
+</head>
+<body>
+
+<!-- 1. COVER -->
+<section class="page cover">
+  <img class="logo" src="../../Logos/PNG_Transparent/gyaan-garden-logo-horizontal-transparent.png" alt="Gyaan Garden logo">
+  <h1>BRAND GUIDELINES</h1>
+  <div class="tag">Where Knowledge Grows</div>
+  <div class="box">
+    <b style="color:#18552E">Our brand promise</b><br>
+    Make early learning feel joyful, approachable and creative through thoughtfully designed kids'
+    educational printables.
+  </div>
+  <div class="box" style="background:#FFFDF5;border-color:#F1E9C8">
+    <b style="color:#18552E">What's new in v3.3</b>
+    <ul style="margin-top:3px">
+      <li>Text colour &amp; contrast rules — which colours may be used for text (§3)</li>
+      <li>Neutral palette: ink, outline and grey colours for printing (§3)</li>
+      <li>Logo minimum sizes and clear space in numbers (§2)</li>
+      <li>Hindi (Devanagari) typography (§4)</li>
+      <li>New section: Illustration style, with examples (§5)</li>
+      <li>This guide is now set in the brand fonts (Baloo 2, Nunito, Andika)</li>
+    </ul>
+  </div>
+  <div class="meta">Official reference for logos, colours, typography and design consistency.<br>
+    Version 3.3 · December 2026 · replaces v3.2</div>
+  <div class="web">www.gyaangarden.com</div>
+  <div class="ftr"><span>Where Knowledge Grows · www.gyaangarden.com</span><span>1</span></div>
+</section>
+
+<!-- 2. FOUNDATION -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>BRAND GUIDELINES</span></div>
+  <h1>1. Brand Foundation</h1>
+  <p>Gyaan Garden creates kids' educational printables for parents and teachers. The brand should feel educational,
+     creative and playful, while keeping layouts clear and easy to use.</p>
+  <table>
+    <tr><td class="k">Brand name</td><td>Gyaan Garden</td></tr>
+    <tr><td class="k">Tagline</td><td>Where Knowledge Grows</td></tr>
+    <tr><td class="k">Niche</td><td>Kids Educational Printables</td></tr>
+    <tr><td class="k">Audience</td><td>Parents &amp; Teachers</td></tr>
+    <tr><td class="k">Age range</td><td>2–7 Years (first product focus: 2–5)</td></tr>
+    <tr><td class="k">Languages</td><td>English first; Hindi products supported (see §4) <span class="new">NEW</span></td></tr>
+    <tr><td class="k">Brand personality</td><td>Educational, Creative &amp; Playful</td></tr>
+    <tr><td class="k">Website</td><td>www.gyaangarden.com</td></tr>
+    <tr><td class="k">Email</td><td>hello.gyaangarden@gmail.com</td></tr>
+    <tr><td class="k">Social media</td><td>Instagram @gyaangarden · Pinterest gyaangarden · Facebook Gyaan Garden</td></tr>
+  </table>
+  <h2>Brand voice</h2>
+  <p>Use warm, encouraging and simple language. Keep instructions short and age-appropriate. Prefer positive
+     phrases that invite children to explore, practise and create.</p>
+  <h2>Do</h2>
+  <ul>
+    <li>Use friendly, encouraging wording.</li>
+    <li>Make learning activities feel inviting and achievable.</li>
+    <li>Keep information clear for parents and teachers.</li>
+  </ul>
+  <h2>Avoid</h2>
+  <ul>
+    <li>Overly formal or technical language in child-facing content.</li>
+    <li>Crowded layouts and excessive decoration.</li>
+    <li>Inconsistent colours, fonts or logo treatments.</li>
+  </ul>
+  <div class="ftr"><span>Where Knowledge Grows · www.gyaangarden.com</span><span>2</span></div>
+</section>
+
+<!-- 3. LOGO -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>BRAND GUIDELINES</span></div>
+  <h1>2. Logo System</h1>
+  <p>Use the approved logo versions consistently. Choose the version that fits the available space; do not redraw,
+     stretch or rearrange the artwork.</p>
+  <div style="display:flex;gap:8mm;align-items:flex-end;margin-top:4px">
+    <div style="flex:1.7">
+      <h2 style="margin-top:0">Horizontal logo</h2>
+      <div style="text-align:center"><img style="width:80mm" src="../../Logos/PNG_Transparent/gyaan-garden-logo-horizontal-transparent.png" alt=""></div>
+      <div class="cap">Website headers, wide banners, email signatures, worksheet footers, landscape layouts.</div>
+    </div>
+    <div style="flex:1">
+      <h2 style="margin-top:0">Circular logo</h2>
+      <div style="text-align:center"><img style="width:28mm" src="../../Logos/PNG_Transparent/gyaan-garden-logo-circular-transparent.png" alt=""></div>
+      <div class="cap">Social profile images, square and compact placements, stickers.</div>
+    </div>
+  </div>
+  <h2>Logo files</h2>
+  <table>
+    <tr><th style="width:27%">Version</th><th>Use for</th><th style="width:29%">Folder (01_Brand/Logos/)</th></tr>
+    <tr><td>PNG – white bg</td><td>White pages, documents</td><td>PNG_White_Background</td></tr>
+    <tr><td>PNG – transparent</td><td>Cream backgrounds; circular badge on any colour</td><td>PNG_Transparent</td></tr>
+    <tr><td>SVG – vector</td><td>Print, Canva, any size</td><td>SVG_Vector</td></tr>
+    <tr><td>Black &amp; white</td><td><b>Worksheet footers</b>, B&amp;W printing</td><td>Black_and_White</td></tr>
+    <tr><td>Icon &amp; favicons</td><td>Icon: corners, watermarks · Favicons: website &amp; store tab</td><td>Icon_and_Favicon</td></tr>
+  </table>
+  <h2>Logo rules</h2>
+  <ul>
+    <li>Preserve the original proportions; never stretch or squeeze.</li>
+    <li><b>Horizontal logo &amp; icon: white or cream (#FFFDF5) backgrounds only</b> — the yellow flower disappears on yellow and the
+        dark text disappears on dark green. The circular badge (white inside) works on any background.</li>
+    <li>Do not add shadows, outlines, gradients or extra decorative elements to the logo.</li>
+    <li>Do not recolour the logo, except by using the approved Black &amp; white version.</li>
+  </ul>
+  <div class="ftr"><span>Where Knowledge Grows · www.gyaangarden.com</span><span>3</span></div>
+</section>
+
+<!-- 3b. LOGO SIZE -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>BRAND GUIDELINES</span></div>
+  <h1>2. Logo — Size &amp; Clear Space <span class="new">NEW</span></h1>
+  <h2>Clear space</h2>
+  <p>Keep an empty area around the logo on all four sides. The clear space <b>X</b> equals the height of the capital
+     <b>“G”</b> in “Gyaan” — about <b>¼ of the logo height</b>. No text, picture, line or page edge may enter this area.</p>
+  <div style="text-align:center;margin:6px 0 4px">
+    <div class="cs">
+      <span class="x" style="top:2.5mm;left:50%;transform:translateX(-50%)">X</span>
+      <span class="x" style="bottom:2.5mm;left:50%;transform:translateX(-50%)">X</span>
+      <span class="x" style="left:3mm;top:50%;transform:translateY(-50%)">X</span>
+      <span class="x" style="right:3mm;top:50%;transform:translateY(-50%)">X</span>
+      <img src="../../Logos/PNG_White_Background/gyaan-garden-logo-horizontal.png" alt="">
+    </div>
+  </div>
+  <div class="cap" style="text-align:center">Example: a 60 mm wide horizontal logo is about 21 mm tall, so X ≈ 5 mm.</div>
+  <h2>Minimum sizes</h2>
+  <table>
+    <tr><th style="width:40%">Version</th><th>Print (minimum width)</th><th>Screen (minimum width)</th></tr>
+    <tr><td>Horizontal (with tagline)</td><td><b>40 mm</b></td><td><b>300 px</b></td></tr>
+    <tr><td>Horizontal — worksheet footer only</td><td><b>28 mm</b> (B&amp;W version)</td><td>—</td></tr>
+    <tr><td>Circular badge</td><td><b>15 mm</b></td><td><b>64 px</b></td></tr>
+    <tr><td>Icon (flower + butterfly)</td><td><b>8 mm</b></td><td><b>16 px</b> (favicon)</td></tr>
+  </table>
+  <p class="small">Below 40 mm the tagline is hard to read, so the 28 mm footer logo is the only exception. Use the icon only where the full name is already on the page.</p>
+  <h2>Recommended sizes</h2>
+  <table>
+    <tr><th style="width:42%">Where</th><th>Logo</th><th>Size</th></tr>
+    <tr><td>Product cover</td><td>Horizontal, colour</td><td>50–60 mm wide</td></tr>
+    <tr><td>Worksheet footer (every activity page)</td><td>Horizontal, Black &amp; white</td><td>28 mm wide</td></tr>
+    <tr><td>Terms / thank-you page</td><td>Horizontal, colour</td><td>45–55 mm wide</td></tr>
+    <tr><td>Listing image (2000 × 2000 px)</td><td>Horizontal, colour</td><td>400–600 px wide</td></tr>
+    <tr><td>Instagram / Pinterest profile</td><td>Circular</td><td>Fill the frame</td></tr>
+    <tr><td>Watermark on previews</td><td>Icon, 15–20% opacity</td><td>Any size</td></tr>
+  </table>
+  <h2>Size comparison (actual size when printed at 100%)</h2>
+  <div class="sizes">
+    <div><img style="width:40mm" src="../../Logos/PNG_White_Background/gyaan-garden-logo-horizontal.png" alt=""><br>40 mm — minimum</div>
+    <div><img style="width:28mm" src="../../Logos/Black_and_White/gyaan-garden-logo-horizontal-bw.png" alt=""><br>28 mm — footer only</div>
+    <div><img style="width:15mm" src="../../Logos/PNG_Transparent/gyaan-garden-logo-circular-transparent.png" alt=""><br>15 mm</div>
+    <div><img style="width:8mm" src="../../Logos/Icon_and_Favicon/gyaan-garden-icon-transparent.png" alt=""><br>8 mm</div>
+  </div>
+  <div class="ftr"><span>Where Knowledge Grows · www.gyaangarden.com</span><span>4</span></div>
+</section>
+
+<!-- 4. COLOUR -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>BRAND GUIDELINES</span></div>
+  <h1>3. Colour Palette</h1>
+  <p>The core palette combines deep green for trust and readability, fresh green for energy, and yellow for cheerful
+     highlights. Cream may be used as a soft background.</p>
+  <table>
+    <tr><th style="width:32mm">Colour</th><th style="width:38mm">Name · HEX</th><th>Use for</th><th style="width:30mm">Text on white?</th></tr>
+    <tr><td><div class="sw" style="background:#18552E"></div></td><td><b>Primary Green</b><br>#18552E</td><td class="small">Main headings, key text and strong brand elements</td><td><span class="ok">✓ Any size</span><br><span class="small">contrast 8.8 : 1</span></td></tr>
+    <tr><td><div class="sw" style="background:#4D963C"></div></td><td><b>Leaf Green</b><br>#4D963C</td><td class="small">Supporting illustration colour; large headings only</td><td><span style="color:#8A5A00;font-weight:800">Large only</span><br><span class="small">3.7 : 1 · 18 pt bold +</span></td></tr>
+    <tr><td><div class="sw" style="background:#78B82A"></div></td><td><b>Secondary Green</b><br>#78B82A</td><td class="small">Borders, frames, start dots, icons, illustrations</td><td><span class="no">✗ Never</span><br><span class="small">2.4 : 1</span></td></tr>
+    <tr><td><div class="sw" style="background:#FFC928"></div></td><td><b>Accent Yellow</b><br>#FFC928</td><td class="small">Badges, highlights, small cheerful details (as a fill)</td><td><span class="no">✗ Never</span><br><span class="small">1.5 : 1</span></td></tr>
+    <tr><td><div class="sw" style="background:#F28C18"></div></td><td><b>Butterfly Orange</b><br>#F28C18</td><td class="small">Optional small illustration accent</td><td><span class="no">✗ Never</span><br><span class="small">2.5 : 1</span></td></tr>
+    <tr><td><div class="sw" style="background:#FFFDF5"></div></td><td><b>Soft Cream</b><br>#FFFDF5</td><td class="small">Soft page backgrounds and panels (covers, posters, listing images)</td><td class="small">Background only</td></tr>
+  </table>
+  <h2>Colour usage guidance</h2>
+  <ul>
+    <li>Use Primary Green for important text to maintain strong contrast on light backgrounds.</li>
+    <li>Use Secondary Green and Accent Yellow as supporting colours rather than making every element bright.</li>
+    <li>Use Soft Cream sparingly as a gentle alternative to pure white.</li>
+    <li>Keep worksheets mostly white to reduce ink use when printed. Brand colour on activity pages: max ~10% of the page.</li>
+  </ul>
+  <h2>Suggested balance</h2>
+  <div class="bal">
+    <div style="flex:4;background:#18552E;color:#fff">Green tones</div>
+    <div style="flex:2;background:#FFC928;color:#18552E">Yellow accents</div>
+    <div style="flex:4;background:#FFFDF5;color:#333">White / cream space</div>
+  </div>
+  <div class="ftr"><span>Where Knowledge Grows · www.gyaangarden.com</span><span>5</span></div>
+</section>
+
+<!-- 4b. TEXT COLOUR + NEUTRALS -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>BRAND GUIDELINES</span></div>
+  <h1>3. Text Colours &amp; Neutrals <span class="new">NEW</span></h1>
+  <h2>The text colour rule</h2>
+  <div class="warn"><b>Text is always Primary Green, Ink or Grey.</b> Yellow, Secondary Green and Orange are for shapes,
+    fills, borders and badges — <b>never for text on white or cream</b>. Leaf Green only for big headings (18 pt bold or larger).
+    Light colours become invisible on home printers and in black &amp; white.</div>
+  <div class="demo">
+    <div style="color:#18552E">Trace the letter A<span class="lbl ok">✓ Primary Green</span></div>
+    <div style="color:#222222">Trace the letter A<span class="lbl ok">✓ Ink</span></div>
+    <div style="color:#78B82A">Trace the letter A<span class="lbl no">✗ Secondary Green</span></div>
+    <div style="color:#FFC928">Trace the letter A<span class="lbl no">✗ Yellow</span></div>
+  </div>
+  <h2>Allowed text &amp; background pairs</h2>
+  <div class="demo">
+    <div style="background:#FFC928;color:#18552E">Ages 3–5<span class="lbl">Green on Yellow · 5.7 : 1 ✓</span></div>
+    <div style="background:#18552E;color:#FFFFFF">Free sample<span class="lbl">White on Primary Green · 8.8 : 1 ✓</span></div>
+    <div style="background:#FFFDF5;color:#18552E">Note for grown-ups<span class="lbl">Green on Cream · 8.7 : 1 ✓</span></div>
+  </div>
+  <p class="small" style="margin-top:5px">Never: white on Secondary Green, Yellow or Orange · Yellow on white · Green on Orange.</p>
+  <h2>Neutral palette (for print)</h2>
+  <p>Grey and black colours used on worksheets. Use these exact values so every product prints the same.</p>
+  <table>
+    <tr><th style="width:24mm"></th><th style="width:44mm">Name · HEX</th><th>Use for</th><th style="width:24mm">Text?</th></tr>
+    <tr><td><div class="sws" style="background:#222222"></div></td><td><b>Ink</b> · #222222</td><td class="small">Body text on worksheets, colouring outlines, cut lines</td><td class="ok">✓</td></tr>
+    <tr><td><div class="sws" style="background:#2B2B2B"></div></td><td><b>Outline</b> · #2B2B2B</td><td class="small">Illustration outlines (colour &amp; outline versions)</td><td class="small">—</td></tr>
+    <tr><td><div class="sws" style="background:#6B6B6B"></div></td><td><b>Grey Text</b> · #6B6B6B</td><td class="small">Footer text, page numbers, small notes</td><td class="ok">✓ small</td></tr>
+    <tr><td><div class="sws" style="background:#7A7A7A"></div></td><td><b>Baseline</b> · #7A7A7A</td><td class="small">Baseline of writing lines (1.5 pt)</td><td class="no">✗</td></tr>
+    <tr><td><div class="sws" style="background:#8A8A8A"></div></td><td><b>Trace Grey</b> · #8A8A8A</td><td class="small">Dashed tracing letters and paths</td><td class="no">✗</td></tr>
+    <tr><td><div class="sws" style="background:#B0B0B0"></div></td><td><b>Guide Line</b> · #B0B0B0</td><td class="small">Top / middle writing guide lines (1 pt)</td><td class="no">✗</td></tr>
+  </table>
+  <h2>Pale tints</h2>
+  <table>
+    <tr><td style="width:24mm"><div class="sws" style="background:#F0F6EA"></div></td><td style="width:44mm"><b>Green Panel</b> · #F0F6EA</td><td class="small">Info boxes, table headers, grown-up notes</td></tr>
+    <tr><td><div class="sws" style="background:#F1F7EA"></div></td><td><b>Guide Band</b> · #F1F7EA</td><td class="small">Pale band behind tracing rows (age 2–3)</td></tr>
+    <tr><td><div class="sws" style="background:#DDEFCB"></div></td><td><b>Ground</b> · #DDEFCB</td><td class="small">Grass / ground strip in illustrations and covers</td></tr>
+  </table>
+  <div class="ftr"><span>Where Knowledge Grows · www.gyaangarden.com</span><span>6</span></div>
+</section>
+
+<!-- 5. TYPE -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>BRAND GUIDELINES</span></div>
+  <h1>4. Typography</h1>
+  <p>Use the selected font families consistently across product covers, worksheets, social media and website content.
+     Font files are in <b>01_Brand/Fonts/</b>.</p>
+  <div class="spec"><div class="s" style="font-family:'Baloo 2';font-weight:800">My First Learning Workbook</div>
+    <div class="d"><b>Baloo 2 ExtraBold — primary font.</b> Titles, workbook names, large headings and short callouts. Bold for subheadings.</div></div>
+  <div class="spec"><div class="s" style="font-family:'Nunito';font-weight:600;font-size:15pt">Trace the line. Then colour the picture.</div>
+    <div class="d"><b>Nunito — secondary font.</b> Body copy, instructions, labels, descriptions. Regular for body, SemiBold for instructions.</div></div>
+  <div class="spec"><div class="s" style="font-family:'Andika';font-size:22pt;color:#222">a g b d I l 1 · apple</div>
+    <div class="d"><b>Andika — learning font.</b> Letters and words children read, trace or copy. Its a and g match how children learn to
+      write them; b/d and I/l/1 are easy to tell apart. Not for headings.</div></div>
+  <table>
+    <tr><th>Use</th><th>Font</th><th>Recommended weight</th></tr>
+    <tr><td>Main headings</td><td>Baloo 2</td><td>ExtraBold</td></tr>
+    <tr><td>Subheadings</td><td>Baloo 2</td><td>Bold</td></tr>
+    <tr><td>Body text</td><td>Nunito</td><td>Regular</td></tr>
+    <tr><td>Instructions</td><td>Nunito</td><td>SemiBold</td></tr>
+    <tr><td>Tagline</td><td>Nunito</td><td>Medium / Italic</td></tr>
+    <tr><td>Tracing &amp; letter practice</td><td>Andika</td><td>Regular / Bold</td></tr>
+  </table>
+  <h2>Hindi (Devanagari) <span class="new">NEW</span></h2>
+  <p>Nunito and Andika have <b>no Hindi letters</b>. Baloo 2 has full Devanagari support, so <b>Baloo 2 is the one font for all Hindi text</b>.</p>
+  <div class="spec"><div class="s hi" style="font-weight:800">अ से अनार</div>
+    <div class="d"><b>Hindi headings:</b> Baloo 2 ExtraBold, Primary Green.</div></div>
+  <div class="spec"><div class="s hi" style="font-weight:500;font-size:14pt;color:#222">अक्षर को ट्रेस करो।</div>
+    <div class="d"><b>Hindi instructions &amp; body:</b> Baloo 2 Medium, Ink. Use 1–2 pt larger than the English size.</div></div>
+  <div class="spec"><div class="s hi" style="font-weight:400;font-size:24pt;color:#222">क ख ग घ</div>
+    <div class="d"><b>Hindi tracing &amp; letters:</b> Baloo 2 Regular. Keep the shirorekha (top line) as part of each letter.</div></div>
+  <p class="small"><b>Bilingual pages:</b> English in Nunito/Andika, Hindi in Baloo 2, same colour and size step. Put the Hindi line under the English.
+     All fonts are free under the SIL Open Font License and may be embedded in PDFs that are sold. The logo lettering is custom artwork, not one of these fonts.</p>
+  <div class="ftr"><span>Where Knowledge Grows · www.gyaangarden.com</span><span>7</span></div>
+</section>
+
+<!-- 6. ILLUSTRATION -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>BRAND GUIDELINES</span></div>
+  <h1>5. Illustration Style <span class="new">NEW</span></h1>
+  <p>Every Gyaan Garden picture comes from one illustration set, so all products look like one family.
+     Pictures are made with Claude (AI-assisted) for Gyaan Garden — disclose this where a marketplace requires it (e.g. Etsy).</p>
+  <h2>Colour version</h2>
+  <div class="ill">
+    <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50 30 C50 23 52 18 56 14" fill="none" stroke="#2B2B2B" stroke-width="1.060" stroke-linejoin="round" stroke-linecap="round"/><path d="M51 24 C58 13 74 12 77 17 C71 25 60 28 51 24 Z" fill="#78B82A" stroke="#2B2B2B" stroke-width="1.060" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 31 C40 23 18 25 18 50 C18 75 35 90 50 84 C65 90 82 75 82 50 C82 25 60 23 50 31 Z" fill="#E94B3C" stroke="#2B2B2B" stroke-width="1.060" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="33" cy="48" rx="4" ry="8.5" transform="rotate(-20 33 48)" fill="#FFFFFF" opacity="0.55"/></svg>
+<figcaption>apple</figcaption></figure>
+    <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M80.0 50.0 L94.0 50.0" stroke="#2B2B2B" stroke-width="1.060" stroke-linecap="round"/><path d="M71.2 71.2 L81.1 81.1" stroke="#2B2B2B" stroke-width="1.060" stroke-linecap="round"/><path d="M50.0 80.0 L50.0 94.0" stroke="#2B2B2B" stroke-width="1.060" stroke-linecap="round"/><path d="M28.8 71.2 L18.9 81.1" stroke="#2B2B2B" stroke-width="1.060" stroke-linecap="round"/><path d="M20.0 50.0 L6.0 50.0" stroke="#2B2B2B" stroke-width="1.060" stroke-linecap="round"/><path d="M28.8 28.8 L18.9 18.9" stroke="#2B2B2B" stroke-width="1.060" stroke-linecap="round"/><path d="M50.0 20.0 L50.0 6.0" stroke="#2B2B2B" stroke-width="1.060" stroke-linecap="round"/><path d="M71.2 28.8 L81.1 18.9" stroke="#2B2B2B" stroke-width="1.060" stroke-linecap="round"/><circle cx="50" cy="50" r="24" fill="#FFC928" stroke="#2B2B2B" stroke-width="1.060" stroke-linejoin="round" stroke-linecap="round"/><circle cx="42" cy="46" r="2.6" fill="#2B2B2B"/><circle cx="58" cy="46" r="2.6" fill="#2B2B2B"/><path d="M42 56 Q50 63 58 56" fill="none" stroke="#2B2B2B" stroke-width="1.060" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<figcaption>sun</figcaption></figure>
+    <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><ellipse cx="43" cy="31" rx="11" ry="16" transform="rotate(-25 43 31)" fill="#E3F1FB" stroke="#2B2B2B" stroke-width="1.060" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="61" cy="31" rx="11" ry="16" transform="rotate(20 61 31)" fill="#E3F1FB" stroke="#2B2B2B" stroke-width="1.060" stroke-linejoin="round" stroke-linecap="round"/><path d="M79 54 L90 58 L79 62 Z" fill="#2B2B2B"/><ellipse cx="54" cy="58" rx="26" ry="19" fill="#FFC928" stroke="#2B2B2B" stroke-width="1.060" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 40 L50 76 M62 41 L62 75" stroke="#2B2B2B" stroke-width="6"/><ellipse cx="54" cy="58" rx="26" ry="19" fill="none" stroke="#2B2B2B" stroke-width="1.060" stroke-linejoin="round" stroke-linecap="round"/><path d="M24 45 Q20 35 14 33 M30 45 Q32 35 38 31" fill="none" stroke="#2B2B2B" stroke-width="1.060" stroke-linejoin="round" stroke-linecap="round"/><circle cx="14" cy="33" r="2.2" fill="#2B2B2B"/><circle cx="38" cy="31" r="2.2" fill="#2B2B2B"/><circle cx="28" cy="57" r="13" fill="#FFC928" stroke="#2B2B2B" stroke-width="1.060" stroke-linejoin="round" stroke-linecap="round"/><circle cx="24" cy="54" r="2.4" fill="#2B2B2B"/><circle cx="24.7" cy="53.3" r="0.7" fill="#fff"/><path d="M20 62 Q24 65 29 62" fill="none" stroke="#2B2B2B" stroke-width="0.848" stroke-linejoin="round" stroke-linecap="round"/><circle cx="32" cy="61" r="2.6" fill="#F7A8B8" opacity="0.7"/></svg>
+<figcaption>bee</figcaption></figure>
+    <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M68 50 L92 32 L88 50 L92 68 Z" fill="#F28C18" stroke="#2B2B2B" stroke-width="1.060" stroke-linejoin="round" stroke-linecap="round"/><path d="M36 33 Q48 20 60 33 Z" fill="#F28C18" stroke="#2B2B2B" stroke-width="1.060" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="44" cy="50" rx="30" ry="20" fill="#F28C18" stroke="#2B2B2B" stroke-width="1.060" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 42 Q54 50 50 58 M60 42 Q64 50 60 58" fill="none" stroke="#2B2B2B" stroke-width="0.636" stroke-linejoin="round" stroke-linecap="round"/><circle cx="26" cy="45" r="5" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="0.742" stroke-linejoin="round" stroke-linecap="round"/><circle cx="25" cy="45" r="2.5" fill="#2B2B2B"/><path d="M17 56 Q21 59 26 57" fill="none" stroke="#2B2B2B" stroke-width="0.848" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<figcaption>fish</figcaption></figure>
+    <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="64" y="20" width="9" height="20" fill="#9C6B3F" stroke="#2B2B2B" stroke-width="1.060" stroke-linejoin="round" stroke-linecap="round"/><rect x="20" y="46" width="60" height="44" fill="#FFE9B0" stroke="#2B2B2B" stroke-width="1.060" stroke-linejoin="round" stroke-linecap="round"/><path d="M12 50 L50 16 L88 50 Z" fill="#E94B3C" stroke="#2B2B2B" stroke-width="1.060" stroke-linejoin="round" stroke-linecap="round"/><rect x="42" y="64" width="16" height="26" rx="2" fill="#D9A066" stroke="#2B2B2B" stroke-width="1.060" stroke-linejoin="round" stroke-linecap="round"/><circle cx="54.5" cy="78" r="1.4" fill="#2B2B2B"/><rect x="26" y="56" width="12" height="12" fill="#E3F1FB" stroke="#2B2B2B" stroke-width="1.060" stroke-linejoin="round" stroke-linecap="round"/><path d="M32 56 L32 68 M26 62 L38 62" fill="none" stroke="#2B2B2B" stroke-width="0.742" stroke-linejoin="round" stroke-linecap="round"/><rect x="62" y="56" width="12" height="12" fill="#E3F1FB" stroke="#2B2B2B" stroke-width="1.060" stroke-linejoin="round" stroke-linecap="round"/><path d="M68 56 L68 68 M62 62 L74 62" fill="none" stroke="#2B2B2B" stroke-width="0.742" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<figcaption>house</figcaption></figure>
+  </div>
+  <h2>Outline version (colouring pages &amp; B&amp;W)</h2>
+  <div class="ill">
+    <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M50 30 C50 23 52 18 56 14" fill="none" stroke="#2B2B2B" stroke-width="1.590" stroke-linejoin="round" stroke-linecap="round"/><path d="M51 24 C58 13 74 12 77 17 C71 25 60 28 51 24 Z" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.590" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 31 C40 23 18 25 18 50 C18 75 35 90 50 84 C65 90 82 75 82 50 C82 25 60 23 50 31 Z" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.590" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="33" cy="48" rx="4" ry="8.5" transform="rotate(-20 33 48)" fill="none" opacity="0.55"/></svg>
+<figcaption>apple</figcaption></figure>
+    <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M80.0 50.0 L94.0 50.0" stroke="#2B2B2B" stroke-width="1.590" stroke-linecap="round"/><path d="M71.2 71.2 L81.1 81.1" stroke="#2B2B2B" stroke-width="1.590" stroke-linecap="round"/><path d="M50.0 80.0 L50.0 94.0" stroke="#2B2B2B" stroke-width="1.590" stroke-linecap="round"/><path d="M28.8 71.2 L18.9 81.1" stroke="#2B2B2B" stroke-width="1.590" stroke-linecap="round"/><path d="M20.0 50.0 L6.0 50.0" stroke="#2B2B2B" stroke-width="1.590" stroke-linecap="round"/><path d="M28.8 28.8 L18.9 18.9" stroke="#2B2B2B" stroke-width="1.590" stroke-linecap="round"/><path d="M50.0 20.0 L50.0 6.0" stroke="#2B2B2B" stroke-width="1.590" stroke-linecap="round"/><path d="M71.2 28.8 L81.1 18.9" stroke="#2B2B2B" stroke-width="1.590" stroke-linecap="round"/><circle cx="50" cy="50" r="24" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.590" stroke-linejoin="round" stroke-linecap="round"/><circle cx="42" cy="46" r="2.6" fill="#2B2B2B"/><circle cx="58" cy="46" r="2.6" fill="#2B2B2B"/><path d="M42 56 Q50 63 58 56" fill="none" stroke="#2B2B2B" stroke-width="1.590" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<figcaption>sun</figcaption></figure>
+    <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><ellipse cx="43" cy="31" rx="11" ry="16" transform="rotate(-25 43 31)" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.590" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="61" cy="31" rx="11" ry="16" transform="rotate(20 61 31)" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.590" stroke-linejoin="round" stroke-linecap="round"/><path d="M79 54 L90 58 L79 62 Z" fill="#2B2B2B"/><ellipse cx="54" cy="58" rx="26" ry="19" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.590" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 40 L50 76 M62 41 L62 75" stroke="#2B2B2B" stroke-width="6"/><ellipse cx="54" cy="58" rx="26" ry="19" fill="none" stroke="#2B2B2B" stroke-width="1.590" stroke-linejoin="round" stroke-linecap="round"/><path d="M24 45 Q20 35 14 33 M30 45 Q32 35 38 31" fill="none" stroke="#2B2B2B" stroke-width="1.590" stroke-linejoin="round" stroke-linecap="round"/><circle cx="14" cy="33" r="2.2" fill="#2B2B2B"/><circle cx="38" cy="31" r="2.2" fill="#2B2B2B"/><circle cx="28" cy="57" r="13" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.590" stroke-linejoin="round" stroke-linecap="round"/><circle cx="24" cy="54" r="2.4" fill="#2B2B2B"/><circle cx="24.7" cy="53.3" r="0.7" fill="#fff"/><path d="M20 62 Q24 65 29 62" fill="none" stroke="#2B2B2B" stroke-width="1.272" stroke-linejoin="round" stroke-linecap="round"/><circle cx="32" cy="61" r="2.6" fill="none" opacity="0.7"/></svg>
+<figcaption>bee</figcaption></figure>
+    <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M68 50 L92 32 L88 50 L92 68 Z" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.590" stroke-linejoin="round" stroke-linecap="round"/><path d="M36 33 Q48 20 60 33 Z" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.590" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="44" cy="50" rx="30" ry="20" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.590" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 42 Q54 50 50 58 M60 42 Q64 50 60 58" fill="none" stroke="#2B2B2B" stroke-width="0.954" stroke-linejoin="round" stroke-linecap="round"/><circle cx="26" cy="45" r="5" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.113" stroke-linejoin="round" stroke-linecap="round"/><circle cx="25" cy="45" r="2.5" fill="#2B2B2B"/><path d="M17 56 Q21 59 26 57" fill="none" stroke="#2B2B2B" stroke-width="1.272" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<figcaption>fish</figcaption></figure>
+    <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect x="64" y="20" width="9" height="20" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.590" stroke-linejoin="round" stroke-linecap="round"/><rect x="20" y="46" width="60" height="44" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.590" stroke-linejoin="round" stroke-linecap="round"/><path d="M12 50 L50 16 L88 50 Z" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.590" stroke-linejoin="round" stroke-linecap="round"/><rect x="42" y="64" width="16" height="26" rx="2" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.590" stroke-linejoin="round" stroke-linecap="round"/><circle cx="54.5" cy="78" r="1.4" fill="#2B2B2B"/><rect x="26" y="56" width="12" height="12" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.590" stroke-linejoin="round" stroke-linecap="round"/><path d="M32 56 L32 68 M26 62 L38 62" fill="none" stroke="#2B2B2B" stroke-width="1.113" stroke-linejoin="round" stroke-linecap="round"/><rect x="62" y="56" width="12" height="12" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="1.590" stroke-linejoin="round" stroke-linecap="round"/><path d="M68 56 L68 68 M62 62 L74 62" fill="none" stroke="#2B2B2B" stroke-width="1.113" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<figcaption>house</figcaption></figure>
+  </div>
+  <div class="two">
+    <div>
+      <h2>Style rules</h2>
+      <ul>
+        <li>Simple, flat, cute vector (SVG). Rounded shapes, no gradients, no shading, no 3D.</li>
+        <li>Dark outline <b>#2B2B2B</b> on every shape — 3 pt in colour, thicker in outline versions.</li>
+        <li>Every picture exists twice: <b>colour</b> and <b>outline</b> (white fill).</li>
+        <li>Instantly recognisable to a 2-year-old: real apple, not a “stylised fruit”.</li>
+        <li>Friendly faces where it fits (dot eyes, small smile).</li>
+        <li>Everyday objects, animals and food familiar in India and abroad.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Avoid</h2>
+      <ul>
+        <li>Mixing in clipart from other sources or styles.</li>
+        <li>Photos, realistic textures or thin hairlines.</li>
+        <li>Grey fills or shading on colouring pages.</li>
+        <li>Open outlines — every shape must be closed for colouring.</li>
+        <li>Scary, violent or brand-name objects.</li>
+      </ul>
+      <h2>Where they live</h2>
+      <p class="small">03_Products/Illustrations/colour/ and /outline/, named <b>gg-&lt;name&gt;.svg</b>. Log new ones in the licence tracker.</p>
+    </div>
+  </div>
+  <h2>Illustration colours</h2>
+  <p class="small">Brand colours first. These extra natural colours are allowed inside illustrations only (never for text or layout):</p>
+  <div class="pal">
+    <div><span style="background:#E94B3C"></span>Apple Red<br>#E94B3C</div>
+    <div><span style="background:#F7A8B8"></span>Cheek Pink<br>#F7A8B8</div>
+    <div><span style="background:#4FA3E0"></span>Water Blue<br>#4FA3E0</div>
+    <div><span style="background:#E3F1FB"></span>Sky Blue<br>#E3F1FB</div>
+    <div><span style="background:#9C6B3F"></span>Wood Brown<br>#9C6B3F</div>
+    <div><span style="background:#D9A066"></span>Sand<br>#D9A066</div>
+    <div><span style="background:#F5C9A0"></span>Skin Light<br>#F5C9A0</div>
+    <div><span style="background:#C0603F"></span>Roof / Clay<br>#C0603F</div>
+  </div>
+  <div class="ftr"><span>Where Knowledge Grows · www.gyaangarden.com</span><span>8</span></div>
+</section>
+
+<!-- 7. WORKSHEETS -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>BRAND GUIDELINES</span></div>
+  <h1>6. Worksheet Design Rules</h1>
+  <p>Worksheets should be simple, inviting and practical to print. For ages 2–7, adapt activity difficulty, text size and
+     amount of content to the specific age band. Full product rules: <b>PDF Product Guide</b> (03_Products/Templates/).</p>
+  <table>
+    <tr><th style="width:28%">Element</th><th>Guideline</th></tr>
+    <tr><td>Page size</td><td>Every product in two sizes: <b>A4</b> (India, UK, most countries) and
+        <b>US Letter</b> (USA, Canada). Portrait by default unless an activity needs landscape. Keep important content
+        at least 12 mm from every edge so it fits both sizes and all printers.</td></tr>
+    <tr><td>Background</td><td>White on activity pages. Cream only on covers, posters and listing images.</td></tr>
+    <tr><td>Headings</td><td>Baloo 2 ExtraBold in Primary Green.</td></tr>
+    <tr><td>Instructions</td><td>Nunito SemiBold in Ink or Primary Green; one action word, max 8 words for ages 2–5.</td></tr>
+    <tr><td>Text colour</td><td>Primary Green, Ink or Grey Text only (§3). <span class="new">NEW</span></td></tr>
+    <tr><td>Illustrations</td><td>From the Gyaan Garden illustration set only (§5); outline version on colouring pages.</td></tr>
+    <tr><td>Activity space</td><td>Leave generous room for tracing, colouring, matching or writing.</td></tr>
+    <tr><td>Writing lines</td><td>Every tracing product comes in two versions: <b>3-line</b> (top, dotted middle, base — international)
+        and <b>4-line</b> (Indian school style).</td></tr>
+    <tr><td>Brand mark</td><td>Black &amp; white horizontal logo, 28 mm wide, bottom-left of the footer.</td></tr>
+    <tr><td>Footer text</td><td>© 2026 Gyaan Garden · For personal &amp; single-classroom use only<br>
+        <span class="small">Nunito 8 pt, Grey Text. Update the year each January.</span></td></tr>
+  </table>
+  <h2>Age-appropriate design reminders</h2>
+  <ul>
+    <li>Ages 2–3: large pictures, very simple matching, colouring, sorting and adult-supported activities.</li>
+    <li>Ages 4–5: early letter/number recognition, patterns, tracing and simple visual puzzles.</li>
+    <li>Ages 6–7: more independent practice, early reading, number work and multi-step activities.</li>
+  </ul>
+  <h2>Printing check</h2>
+  <p>Before publishing, print sample pages at actual size on both A4 and US Letter (or check the Letter PDF at 100%
+     zoom if Letter paper is not available). Print one page in <b>black &amp; white</b> too. Check margins, line thickness,
+     contrast, text readability and whether children have enough room to complete each activity.</p>
+  <div class="ftr"><span>Where Knowledge Grows · www.gyaangarden.com</span><span>9</span></div>
+</section>
+
+<!-- 8. SOCIAL -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>BRAND GUIDELINES</span></div>
+  <h1>7. Social Media &amp; Consistency</h1>
+  <p>Keep social media templates visually related to the worksheets so customers recognise Gyaan Garden across platforms.</p>
+  <h2>Social media rules</h2>
+  <ul>
+    <li>Use the circular logo for square profile placements and the horizontal logo for wide headers.</li>
+    <li>Keep the same green, yellow and cream palette; text follows the text colour rule (§3).</li>
+    <li>Use Baloo 2 for short post headlines and Nunito for descriptions.</li>
+    <li>Keep one main message per graphic; avoid crowding text around illustrations.</li>
+    <li>Make text readable on a phone screen.</li>
+    <li>Use consistent spacing, margins and illustration style across posts.</li>
+    <li>Add www.gyaangarden.com to every profile bio and to promotional graphics where space allows.</li>
+  </ul>
+  <h2>Pre-publish brand checklist</h2>
+  <ul class="check">
+    <li>Correct approved logo version used, at or above its minimum size, with clear space</li>
+    <li>Logo proportions and colours preserved</li>
+    <li>Baloo 2, Nunito and Andika used consistently (Baloo 2 for Hindi)</li>
+    <li>Brand colours match the HEX palette; no text in Yellow, Secondary Green or Orange</li>
+    <li>Text is clear and easy to read</li>
+    <li>Illustrations from the Gyaan Garden set only, friendly and age-appropriate</li>
+    <li>Layout has enough white space</li>
+    <li>PDF tested at A4 and US Letter size, and in black &amp; white</li>
+    <li>Social graphic checked at mobile size</li>
+    <li>Website and contact details correct; copyright year current</li>
+  </ul>
+  <h2>Contact</h2>
+  <table class="contact">
+    <tr><td class="k">Website</td><td>www.gyaangarden.com</td></tr>
+    <tr><td class="k">Email</td><td>hello.gyaangarden@gmail.com</td></tr>
+    <tr><td class="k">Social</td><td>Instagram @gyaangarden · Pinterest gyaangarden · Facebook Gyaan Garden</td></tr>
+  </table>
+  <p style="margin-top:9px">Keep this guide as the single reference for future Gyaan Garden designs. If the brand identity changes, update
+     this document first, then apply the change consistently to new materials.</p>
+  <p style="font-family:'Baloo 2';font-weight:800;color:#18552E;font-size:12pt">Gyaan Garden | Where Knowledge Grows | www.gyaangarden.com</p>
+  <div class="ftr"><span>Where Knowledge Grows · www.gyaangarden.com</span><span>10</span></div>
+</section>
+
+<script>
+  // Overflow check: flags any page whose content runs into the footer.
+  const bad = [];
+  document.querySelectorAll('.page').forEach((p, i) => {
+    const f = p.querySelector('.ftr');
+    if (!f) return;
+    const limit = f.getBoundingClientRect().top - 2;
+    let maxBottom = 0;
+    for (const c of p.children) { if (c !== f) maxBottom = Math.max(maxBottom, c.getBoundingClientRect().bottom); }
+    if (maxBottom > limit) bad.push(i + 1);
+  });
+  document.body.setAttribute('data-overflow', bad.join(',') || 'none');
+</script>
+</body>
+</html>

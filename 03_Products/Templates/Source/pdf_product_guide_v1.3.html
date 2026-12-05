@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gyaan Garden — PDF Product Guide v1.3</title>
+<style>
+  @font-face { font-family: "Baloo 2"; src: url("../../../01_Brand/Fonts/Baloo2-Variable.ttf") format("truetype"); font-weight: 400 800; }
+  @font-face { font-family: "Nunito"; src: url("../../../01_Brand/Fonts/Nunito-Variable.ttf") format("truetype"); font-weight: 200 1000; }
+  @font-face { font-family: "Andika"; src: url("../../../01_Brand/Fonts/Andika-Regular.ttf") format("truetype"); font-weight: 400; }
+
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: "Nunito", sans-serif; color: #333; font-size: 10pt; line-height: 1.5;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 210mm; height: 297mm; padding: 16mm 18mm 20mm; position: relative; overflow: hidden;
+          page-break-after: always; break-after: page; }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+  .hdr { display: flex; justify-content: space-between; font-size: 8pt; letter-spacing: .3px;
+         border-bottom: 1px solid #D5DED6; padding-bottom: 6px; margin-bottom: 8mm; }
+  .hdr b { color: #2F5D3A; } .hdr span { color: #666; }
+  .ftr { position: absolute; left: 18mm; right: 18mm; bottom: 10mm; display: flex; justify-content: space-between;
+         font-size: 8pt; color: #666; border-top: 1px solid #D5DED6; padding-top: 6px; }
+  h1 { font-family: "Baloo 2"; font-weight: 800; color: #2F5D3A; font-size: 22pt; margin: 0 0 6px; line-height: 1.15; }
+  h2 { font-family: "Baloo 2"; font-weight: 700; color: #2F5D3A; font-size: 12.5pt; margin: 12px 0 5px; }
+  h3 { font-family: "Baloo 2"; font-weight: 700; color: #2F5D3A; font-size: 10.5pt; margin: 10px 0 3px; }
+  p { margin: 0 0 6px; }
+  ul { margin: 0 0 4px; padding: 0; list-style: none; }
+  ul li { padding-left: 11px; text-indent: -11px; }
+  ul li::before { content: "• "; color: #D9A441; font-weight: bold; }
+  table { width: 100%; border-collapse: collapse; margin: 4px 0 6px; font-size: 9pt; line-height: 1.4; }
+  td, th { border: 1px solid #D5DED6; padding: 5px 8px; text-align: left; vertical-align: top; }
+  th { background: #EEF2EE; color: #222; }
+  td.k { background: #F7F9F7; font-weight: bold; color: #2F5D3A; }
+  .box { background: #EEF2EE; border: 1px solid #D5DED6; border-radius: 8px; padding: 9px 13px; margin: 8px 0; }
+  .tip { background: #F5EFE0; border: 1px solid #E6DCC4; border-left: 4px solid #D9A441; border-radius: 6px;
+         padding: 7px 11px; margin: 8px 0; font-size: 9.5pt; }
+  .small { font-size: 8.5pt; color: #666; }
+  .two { display: flex; gap: 8mm; } .two > div { flex: 1; }
+  .spec { border: 1px solid #D5DED6; border-radius: 8px; padding: 7px 11px 4px; margin: 0 0 6px; }
+  .spec h3 { margin-top: 0; }
+  .spec .meta { font-size: 8.5pt; color: #2F5D3A; font-weight: bold; margin-bottom: 3px; }
+  .spec ul { font-size: 9pt; }
+  .cover { text-align: center; padding-top: 26mm; }
+  .cover img { width: 150mm; }
+  .cover h1 { font-size: 32pt; margin: 14mm 0 4px; }
+  .cover .tag { color: #2F5D3A; font-style: italic; font-size: 14pt; }
+  .toc { text-align: left; margin: 12mm 14mm 0; columns: 2; column-gap: 10mm; font-size: 10pt; }
+  .toc div { padding: 3px 0; border-bottom: 1px dotted #D5DED6; break-inside: avoid; }
+  .toc b { color: #2F5D3A; display: inline-block; width: 7mm; }
+  .check li::before { content: "☐ "; color: #2F5D3A; }
+  .check li { padding-left: 14px; text-indent: -14px; }
+  svg text { font-family: "Nunito", sans-serif; }
+  .new { display:inline-block; background:#D9A441; color:#000; font-size:8pt; font-weight:800; border-radius:4px; padding:0 5px; margin-left:6px; vertical-align:middle; font-family:"Nunito"; }
+</style>
+</head>
+<body>
+
+<!-- 1. COVER -->
+<section class="page cover">
+  <img src="../../../01_Brand/Logos/PNG_Transparent/gyaan-garden-logo-horizontal-transparent.png" alt="Gyaan Garden">
+  <h1>PDF PRODUCT GUIDE</h1>
+  <div class="tag">How every Gyaan Garden printable is made</div>
+  <div class="box" style="text-align:left;margin:10mm 8mm 0">
+    <b style="color:#222">Purpose</b><br>
+    One set of rules for every printable we sell — tracing, colouring, matching, mazes, flashcards and more —
+    so every product looks like Gyaan Garden, prints well at home or school, and is safe to sell.
+    Read the <b>Master Instruction</b> first (highest priority), then use this guide together with the <b>Brand Guidelines</b> (latest version in 01_Brand/Brand_Guidelines/).
+  </div>
+  <div class="toc">
+    <div><b>1</b>Universal page setup</div>
+    <div><b>2</b>Type sizes &amp; line weights</div>
+    <div><b>3</b>Colour, illustrations &amp; wording</div>
+    <div><b>4</b>Product structure</div>
+    <div><b>5</b>Tracing &amp; writing pages · 5b Pre-writing lanes</div>
+    <div><b>6</b>Colouring, shapes, matching, cut &amp; paste</div>
+    <div><b>7</b>Mazes, puzzles, patterns, maths, reading</div>
+    <div><b>8</b>Flashcards, posters, certificates, bundles</div>
+    <div><b>9</b>Versions, export &amp; delivery</div>
+    <div><b>10</b>Listing images</div>
+    <div><b>11</b>Quality checklist</div>
+    <div><b>12</b>Free samples &amp; approval to sell</div>
+  </div>
+  <p class="small" style="margin-top:14mm">Version 1.3 · December 2026 · follows the Master Instruction and Brand Guidelines v3.5 · www.gyaangarden.com</p>
+  <div class="ftr"><span>Gyaan Garden · PDF Product Guide</span><span>1</span></div>
+</section>
+
+<!-- 2. PAGE SETUP -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>PDF PRODUCT GUIDE</span></div>
+  <h1>1. Universal Page Setup</h1>
+  <p>These rules apply to <b>every</b> PDF, whatever the activity.</p>
+  <table>
+    <tr><th style="width:28%">Setting</th><th>Rule</th></tr>
+    <tr><td class="k">Paper sizes</td><td>Every product in <b>A4</b> (210 × 297 mm) and <b>US Letter</b> (8.5 × 11 in = 215.9 × 279.4 mm).</td></tr>
+    <tr><td class="k">Orientation</td><td>Portrait by default. Landscape only for posters, wide charts or activities that need width.</td></tr>
+    <tr><td class="k">Safe margin</td><td><b>12 mm</b> on every side. Nothing important (text, lines, pictures, logo) inside this border — home printers cut it off.</td></tr>
+    <tr><td class="k">Common safe area</td><td>Design all content inside <b>186 × 255 mm</b>, centred. This area fits inside both A4 and Letter, so one layout works for both sizes.</td></tr>
+    <tr><td class="k">Background</td><td>White. No full-page colour or photo backgrounds (ink cost, uneven printing).</td></tr>
+    <tr><td class="k">Grid</td><td>Work on a 5 mm grid; align boxes, lines and pictures to it for a tidy look.</td></tr>
+  </table>
+  <h2>Page anatomy</h2>
+  <div class="two">
+    <div style="flex:0 0 62mm">
+      <svg viewBox="0 0 210 297" width="62mm" height="87.7mm" xmlns="http://www.w3.org/2000/svg">
+        <rect x="1" y="1" width="208" height="295" fill="#fff" stroke="#999" stroke-width="1.2"/>
+        <rect x="12" y="12" width="186" height="273" fill="none" stroke="#E94B3C" stroke-width="1" stroke-dasharray="4 3"/>
+        <rect x="12" y="12" width="186" height="30" fill="#EEF2EE" stroke="#D9A441" stroke-width="1"/>
+        <text x="20" y="26" font-size="9" font-weight="bold" fill="#2F5D3A">TITLE</text>
+        <text x="20" y="37" font-size="6" fill="#555">Instruction line</text>
+        <text x="130" y="26" font-size="6" fill="#555">Name: ________</text>
+        <rect x="12" y="46" width="186" height="219" fill="#F5EFE0" stroke="#D9A441" stroke-width="1"/>
+        <text x="105" y="160" font-size="11" text-anchor="middle" fill="#8C6A1F">ACTIVITY AREA</text>
+        <rect x="12" y="269" width="186" height="16" fill="#EEF2EE" stroke="#D9A441" stroke-width="1"/>
+        <rect x="16" y="272" width="30" height="10" fill="#bbb"/>
+        <text x="31" y="279" font-size="5" text-anchor="middle" fill="#333">logo</text>
+        <text x="105" y="279" font-size="5" text-anchor="middle" fill="#555">© 2026 Gyaan Garden · footer text</text>
+        <text x="192" y="279" font-size="6" text-anchor="end" fill="#555">3</text>
+        <text x="200" y="9" font-size="6" text-anchor="end" fill="#E94B3C">12 mm safe margin</text>
+      </svg>
+    </div>
+    <div>
+      <table>
+        <tr><th>Zone</th><th>Position (from top)</th><th>Contents</th></tr>
+        <tr><td class="k">Header</td><td>12–42 mm</td><td>Title (Baloo 2), one-line instruction (Nunito), <b>Name: ______</b> on the right (from age 4+).</td></tr>
+        <tr><td class="k">Activity</td><td>46–265 mm</td><td>The activity only. Generous white space.</td></tr>
+        <tr><td class="k">Footer</td><td>269–285 mm</td><td>Left: B&amp;W horizontal logo, 28 mm wide. Centre: footer text. Right: page number.</td></tr>
+      </table>
+      <p class="small">On US Letter the footer sits 12 mm above the bottom edge (≈ 255–267 mm). Anchor the footer to the bottom of the page, not to a fixed number.</p>
+      <div class="tip"><b>Footer text (every activity page):</b><br>© 2026 Gyaan Garden · For personal &amp; single-classroom use only <span class="small">(update the year each January)</span></div>
+    </div>
+  </div>
+  <div class="ftr"><span>Gyaan Garden · PDF Product Guide</span><span>2</span></div>
+</section>
+
+<!-- 3. TYPE & LINES -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>PDF PRODUCT GUIDE</span></div>
+  <h1>2. Type Sizes &amp; Line Weights</h1>
+  <p>Younger children need bigger everything. Pick the column that matches the product's age band.</p>
+  <h2>Type sizes</h2>
+  <table>
+    <tr><th style="width:27%">Text</th><th>Font</th><th>Age 2–3</th><th>Age 4–5</th><th>Age 6–7</th></tr>
+    <tr><td class="k">Page / chapter title</td><td>Baloo 2 ExtraBold</td><td><b>32 pt</b> (cover 48–54 pt)</td><td>30–34 pt</td><td>26–30 pt</td></tr>
+    <tr><td class="k">Subheading</td><td>Baloo 2 Bold</td><td>20 pt</td><td>18 pt</td><td>16 pt</td></tr>
+    <tr><td class="k">Instruction</td><td>Nunito SemiBold</td><td>16 pt</td><td>15 pt</td><td>13–14 pt</td></tr>
+    <tr><td class="k">Word labels (child reads)</td><td>Andika</td><td>36–48 pt</td><td>28–36 pt</td><td>20–24 pt</td></tr>
+    <tr><td class="k">Grown-up notes</td><td>Nunito Regular</td><td colspan="3"><b>11 pt</b>, grey #5F5F5F, label "FOR GROWN-UPS"</td></tr>
+    <tr><td class="k">Name / Date line</td><td>Nunito SemiBold</td><td>— (not needed)</td><td colspan="2">12 pt</td></tr>
+    <tr><td class="k">Footer text · page number</td><td>Nunito Regular</td><td colspan="3">8 pt · 9 pt, grey #5F5F5F</td></tr>
+  </table>
+  <h2>Line weights</h2>
+  <table>
+    <tr><th style="width:27%">Line</th><th>Age 2–3</th><th>Age 4–5</th><th>Age 6–7</th><th>Colour</th></tr>
+    <tr><td class="k">Colouring outline</td><td>4–5 pt</td><td>3 pt</td><td>2 pt</td><td>Deep Green #2F5D3A (Garden Friends line)</td></tr>
+    <tr><td class="k">Picture outline (non-colouring)</td><td>3 pt</td><td>2.5 pt</td><td>2 pt</td><td>Deep Green #2F5D3A</td></tr>
+    <tr><td class="k">Trace line (dashed)</td><td>3 pt, dash 4 / gap 3 mm</td><td>2.5 pt, dash 3/2 mm</td><td>2 pt, dash 2/2 mm</td><td>Grey #7D7D7D</td></tr>
+    <tr><td class="k">Writing guide lines</td><td colspan="3">1 pt (baseline 1.5 pt)</td><td>Grey #B0B0B0 / baseline #7A7A7A</td></tr>
+    <tr><td class="k">Cut line</td><td colspan="3">1.5 pt dashed, with a ✂ scissor icon at the start</td><td>Black #000000</td></tr>
+    <tr><td class="k">Box / frame</td><td colspan="3">1.5–2 pt, corner radius 4 mm</td><td>Deep Green #2F5D3A or grey</td></tr>
+  </table>
+  <h2>Minimum sizes</h2>
+  <table>
+    <tr><th style="width:27%">Item</th><th>Age 2–3</th><th>Age 4–5</th><th>Age 6–7</th></tr>
+    <tr><td class="k">Smallest area to colour</td><td>15 mm</td><td>10 mm</td><td>6 mm</td></tr>
+    <tr><td class="k">Picture / answer box</td><td>45 mm</td><td>30 mm</td><td>22 mm</td></tr>
+    <tr><td class="k">Gap between activities</td><td>12 mm</td><td>10 mm</td><td>8 mm</td></tr>
+    <tr><td class="k">Items per page</td><td>1–2</td><td>3–6</td><td>6–10</td></tr>
+  </table>
+  <div class="tip">pt = points (1 pt ≈ 0.35 mm). When in doubt, go <b>bigger and simpler</b>. A page with fewer, larger items is always better for young children.</div>
+  <div class="ftr"><span>Gyaan Garden · PDF Product Guide</span><span>3</span></div>
+</section>
+
+<!-- 4. COLOUR, ILLUSTRATION, WORDING -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>PDF PRODUCT GUIDE</span></div>
+  <h1>3. Colour, Illustrations &amp; Wording</h1>
+  <h2>Colour on activity pages</h2>
+  <ul>
+    <li>Pages must work when printed in <b>black &amp; white</b>. Never use colour alone to carry meaning ("colour the red ones") unless the child is colouring.</li>
+    <li>Brand colour only as small accents: title, frame, start dots, icons — <b>max ~10% of the page</b>.</li>
+    <li>Colouring pages: outlines only, no grey fills or shading.</li>
+    <li>Every product gets a <b>B&amp;W test print</b> before publishing.</li>
+    <li>Use brand HEX colours only (Brand Guidelines §3). Text only in Deep Green #2F5D3A, Black #000000 or Grey #5F5F5F. Never text in Mustard.</li>
+  </ul>
+  <h2>Illustrations</h2>
+  <ul>
+    <li><b>Style: Garden Friends</b> (Brand Guidelines §5) — seed &amp; leaf shapes, sprout mark, offset print look, Deep Green line (never black), master palette tints, same smiling face. Mascot: <b>Ankur</b>. Made with Claude (AI-assisted).</li>
+    <li>Every illustration exists in two versions: <b>colour</b> and <b>outline</b> (for colouring / B&amp;W).</li>
+    <li>Garden Friends only — never mix in clipart or the old generic set (99_Archive).</li>
+    <li>Pictures must be <b>instantly recognisable</b> to a young child: apple, ball, cat — not a "stylised fruit".</li>
+    <li>Pictures for letters must start with the <b>sound</b> of the letter (A = apple, not "aeroplane"). For X use "x-ray" or "xylophone", or "box" / "fox" clearly marked as the <i>ending</i> sound.</li>
+    <li>Culturally neutral and inclusive: everyday objects, animals and food familiar in India and abroad.</li>
+    <li>Draw new pictures in <span class="small">03_Products/Illustrations/garden_friends.py</span>, save colour + outline SVGs there, log them in the license tracker.</li>
+  </ul>
+  <h2>Instruction wording</h2>
+  <table>
+    <tr><th style="width:30%">Rule</th><th>Example</th></tr>
+    <tr><td class="k">Start with one action word</td><td>Trace · Colour · Match · Circle · Count · Cut · Draw</td></tr>
+    <tr><td class="k">Max 8 words (age 2–5)</td><td>"Trace the letter A." · "Colour the big apple."</td></tr>
+    <tr><td class="k">One instruction per activity</td><td>Split "Trace, then colour" into two numbered steps for age 4+.</td></tr>
+    <tr><td class="k">Positive, friendly</td><td>"You can do it!" · "Great job!" — never "Don't…"</td></tr>
+    <tr><td class="k">Same verb = same icon</td><td>✏ trace / write · 🖍 colour · ✂ cut · 🔗 match · 🔢 count</td></tr>
+  </table>
+  <h2>Spelling</h2>
+  <p>Inside products use <b>British spelling</b> (colour, practise). In store titles and tags include both spellings
+     (e.g. "Colouring / Coloring Pages") so US buyers find them.</p>
+  <div class="ftr"><span>Gyaan Garden · PDF Product Guide</span><span>4</span></div>
+</section>
+
+<!-- 5. PRODUCT STRUCTURE -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>PDF PRODUCT GUIDE</span></div>
+  <h1>4. Product Structure</h1>
+  <p>Every PDF follows the same page order, so customers always know where to find things.</p>
+  <table>
+    <tr><th style="width:6%">#</th><th style="width:25%">Page</th><th>Contents</th><th style="width:15%">Required?</th></tr>
+    <tr><td>1</td><td class="k">Cover</td><td>Product name (Baloo 2), age band, page count, paper size &amp; line style, one hero illustration, horizontal logo (colour).</td><td>Always</td></tr>
+    <tr><td>2</td><td class="k">Note for grown-ups</td><td>What the child practises · how to use (print, laminate, supervise) · printing tips (Actual size / 100%) · encouragement.</td><td>Always</td></tr>
+    <tr><td>3</td><td class="k">Contents</td><td>Section list with page numbers.</td><td>If 12+ pages</td></tr>
+    <tr><td>4</td><td class="k">Activity pages</td><td>The worksheets. Page numbers from here on.</td><td>Always</td></tr>
+    <tr><td>5</td><td class="k">Reward page</td><td>Certificate "I finished … !" or sticker/star chart.</td><td>Recommended</td></tr>
+    <tr><td>6</td><td class="k">Answer key</td><td>Small thumbnails of activity pages with answers marked.</td><td>Mazes, puzzles, maths, matching</td></tr>
+    <tr><td>7</td><td class="k">Thank you + Terms</td><td>From <span class="small">04_Business/Legal_and_Terms/02_PDF_Terms_Page.txt</span>.</td><td>Always (last page)</td></tr>
+  </table>
+  <h2>Cover page spec</h2>
+  <ul>
+    <li>Title 40–48 pt Baloo 2 ExtraBold, Deep Green; subtitle Nunito SemiBold 16 pt.</li>
+    <li>Info badges: <b>Ages 3–5</b> · <b>26 pages</b> · <b>A4</b> · <b>3-line</b> (Mustard #D9A441 pill, black text).</li>
+    <li>The cover may use colour freely — it is also the main listing image.</li>
+    <li>Colour horizontal logo at the top or bottom, 50–60 mm wide, on white/cream only.</li>
+  </ul>
+  <h2>"Note for grown-ups" — template</h2>
+  <div class="box" style="font-size:9.5pt">
+    <b>Hello, grown-ups! 🌱</b><br>
+    This pack helps your child practise <i>[skill]</i>. Each page takes about <i>[5–10]</i> minutes.<br>
+    <b>How to use:</b> Print at <b>Actual size / 100%</b> · Use thick crayons or pencils · Laminate pages to reuse with
+    dry-erase markers · Sit with younger children and praise every try.<br>
+    <b>Tip:</b> Little and often works best — one or two pages a day is plenty.
+  </div>
+  <h2>Recommended page counts</h2>
+  <table>
+    <tr><th>Product size</th><th>Activity pages</th><th>Use</th></tr>
+    <tr><td class="k">Freebie</td><td>3–6</td><td>Email list / social promotion</td></tr>
+    <tr><td class="k">Mini pack</td><td>8–15</td><td>Low-price entry product</td></tr>
+    <tr><td class="k">Standard pack</td><td>20–35</td><td>Main products (e.g. A–Z)</td></tr>
+    <tr><td class="k">Workbook / bundle</td><td>50–150</td><td>Several packs combined</td></tr>
+  </table>
+  <div class="ftr"><span>Gyaan Garden · PDF Product Guide</span><span>5</span></div>
+</section>
+
+<!-- 6. TRACING -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>PDF PRODUCT GUIDE</span></div>
+  <h1>5. Tracing &amp; Writing Pages</h1>
+  <p>Letters, numbers and pre-writing. Tracing products are made in <b>two line styles</b>: 3-line (international) and 4-line (Indian school).</p>
+  <h2>The two line styles</h2>
+  <div class="two">
+    <div>
+      <svg viewBox="0 0 180 60" width="100%" xmlns="http://www.w3.org/2000/svg">
+        <line x1="5" y1="12" x2="175" y2="12" stroke="#B0B0B0" stroke-width="0.8"/>
+        <line x1="5" y1="30" x2="175" y2="30" stroke="#B0B0B0" stroke-width="0.8" stroke-dasharray="3 2"/>
+        <line x1="5" y1="48" x2="175" y2="48" stroke="#7A7A7A" stroke-width="1.3"/>
+        <text x="12" y="48" font-size="47" fill="none" stroke="#7D7D7D" stroke-width="1" stroke-dasharray="2 1.5">A</text>
+        <text x="46" y="48" font-size="26" fill="none" stroke="#7D7D7D" stroke-width="1" stroke-dasharray="2 1.5">a</text>
+        <circle cx="25" cy="12" r="2.4" fill="#D9A441" stroke="#2F5D3A" stroke-width="0.4"/>
+        <text x="80" y="22" font-size="6" fill="#555">top line — capitals &amp; tall letters</text>
+        <text x="80" y="36" font-size="6" fill="#555">dashed midline — small letters</text>
+        <text x="80" y="56" font-size="6" fill="#555">baseline (darker)</text>
+      </svg>
+      <p class="small"><b>3-line:</b> capitals top→base; small letters midline→base; descenders (g, y) below base.</p>
+    </div>
+    <div>
+      <svg viewBox="0 0 180 60" width="100%" xmlns="http://www.w3.org/2000/svg">
+        <line x1="5" y1="8" x2="175" y2="8" stroke="#B0B0B0" stroke-width="0.8"/>
+        <line x1="5" y1="22" x2="175" y2="22" stroke="#B0B0B0" stroke-width="0.8"/>
+        <line x1="5" y1="36" x2="175" y2="36" stroke="#7A7A7A" stroke-width="1.3"/>
+        <line x1="5" y1="50" x2="175" y2="50" stroke="#B0B0B0" stroke-width="0.8"/>
+        <text x="12" y="36" font-size="38" fill="none" stroke="#7D7D7D" stroke-width="1" stroke-dasharray="2 1.5">A</text>
+        <text x="42" y="36" font-size="21" fill="none" stroke="#7D7D7D" stroke-width="1" stroke-dasharray="2 1.5">a</text>
+        <text x="62" y="36" font-size="21" fill="none" stroke="#7D7D7D" stroke-width="1" stroke-dasharray="2 1.5">g</text>
+        <text x="82" y="16" font-size="6" fill="#555">line 1 — capitals &amp; tall letters start</text>
+        <text x="82" y="30" font-size="6" fill="#555">band 2–3 — small letters</text>
+        <text x="82" y="44" font-size="6" fill="#555">line 3 — baseline (darker)</text>
+        <text x="82" y="58" font-size="6" fill="#555">line 4 — descenders (g, y, p)</text>
+      </svg>
+      <p class="small"><b>4-line:</b> capitals line 1→3; small letters line 2→3; tall letters to line 1; descenders to line 4.</p>
+    </div>
+  </div>
+  <h2>Sizes by age</h2>
+  <table>
+    <tr><th style="width:24%">Age</th><th>3-line row height (top→base)</th><th>4-line gap (each)</th><th>Rows per page</th></tr>
+    <tr><td class="k">2–3 (pre-writing)</td><td colspan="2">No letter lines — lanes (§5b), or one giant letter/number 100–120 mm tall for finger tracing</td><td>1 letter · max 8–9 lanes</td></tr>
+    <tr><td class="k">3–4</td><td>30 mm</td><td>10 mm</td><td>4–5</td></tr>
+    <tr><td class="k">4–5</td><td>22–25 mm</td><td>8 mm</td><td>6–7</td></tr>
+    <tr><td class="k">6–7</td><td>15–18 mm</td><td>6 mm</td><td>8–10</td></tr>
+  </table>
+  <h2>Every tracing page</h2>
+  <ul>
+    <li>Font: <b>Andika</b>, letters drawn as grey dashed outline or dotted centre-line (see line weights).</li>
+    <li><b>Mustard start dot</b> (#D9A441, 3–4 mm, with a thin Deep Green ring so it shows in B&amp;W) where the pen starts, plus small numbered arrows for stroke order on the model letter.</li>
+    <li>Row pattern: 1 solid model letter → 3–5 dashed letters to trace → 2 empty spaces to write alone.</li>
+    <li>Letter pages show the letter big at top + one picture starting with that sound + its word (Andika).</li>
+    <li>Pre-writing pages (age 2–4): tracing <b>lanes</b> with start and end pictures (e.g. bee → flower) — full rules in <b>§5b</b>.</li>
+    <li>Numbers: numeral + number word + that many objects to count; include 0 only from age 4+.</li>
+  </ul>
+  <div class="ftr"><span>Gyaan Garden · PDF Product Guide</span><span>6</span></div>
+</section>
+
+<!-- 5b. PRE-WRITING LANES -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>PDF PRODUCT GUIDE</span></div>
+  <h1>5b. Pre-Writing Lanes (Age 2–3) <span class="new">NEW</span></h1>
+  <p>Rules proven in the audit-APPROVED <b>Pre-Writing Lines</b> book (Age 2, v4). Use them for every line-tracing product for ages 2–3.</p>
+  <h2>The lane</h2>
+  <table>
+    <tr><th style="width:30%">Element</th><th>Rule</th></tr>
+    <tr><td class="k">Lane</td><td>Very light cream band #FBF8F1, <b>13–22 mm wide</b> (16 mm standard; 20–22 mm for finger lanes). The child stays inside it.</td></tr>
+    <tr><td class="k">Dashed line</td><td>Centre of the lane, 3 pt (1.06 mm), grey #7D7D7D, round ends. <b>Visible dash 4 mm, gap 3 mm</b> (SVG: dasharray 2.94 4.06 with round caps).</td></tr>
+    <tr><td class="k">Start dot</td><td>Mustard #D9A441 circle, about 5.5 mm, with a thin Deep Green ring — visible in B&amp;W.</td></tr>
+    <tr><td class="k">Arrow</td><td>Small Deep Green arrow near the start, showing the direction.</td></tr>
+    <tr><td class="k">Dots mode</td><td>Grey dots about 6.5 mm apart instead of dashes — the easier step.</td></tr>
+    <tr><td class="k">“Your turn!”</td><td>The last lane on every page has <b>no dashes</b>: start dot, arrow and a small end ring only.</td></tr>
+    <tr><td class="k">Pictures</td><td>Garden Friends start and end pictures, 28–36 mm (e.g. bee → flower, car → garage).</td></tr>
+  </table>
+  <h2>The page</h2>
+  <table>
+    <tr><th style="width:30%">Element</th><th>Rule</th></tr>
+    <tr><td class="k">Lanes per page</td><td><b>Fewer and wider</b>: max 8–9 lanes for age 2; 1–2 lanes on loop, circle and spiral pages.</td></tr>
+    <tr><td class="k">Header</td><td>Eyebrow (skill), chapter title <b>Baloo 2 ExtraBold 32 pt</b>, skill chip, thin Mustard rule.</td></tr>
+    <tr><td class="k">Instruction</td><td>Nunito Bold 16 pt, black, max 8 words, starts with an action word (“Trace the zigzag lines.”).</td></tr>
+    <tr><td class="k">Grown-up tip</td><td>Nunito 11 pt, grey, after the label <b>FOR GROWN-UPS</b>, at the bottom of the page.</td></tr>
+    <tr><td class="k">Finger tracing</td><td>On loops, spirals, circles and other hard shapes, the tip says finger tracing is enough. Use a “1 Finger → 2 Crayon” pair.</td></tr>
+  </table>
+  <h2>Order &amp; repetition</h2>
+  <p class="small">Finger warm-up → scribbling → standing, sleeping and slanting lines → zigzag → curves and waves → loops, circles, spirals → roads and paths → mixed review → certificate.
+     Each skill block repeats 5 steps: intro, dots, short lines, long lines, picture path.</p>
+  <div class="ftr"><span>Gyaan Garden · PDF Product Guide</span><span>7</span></div>
+</section>
+
+<!-- 7. COLOURING, SHAPES, MATCHING, CUT & PASTE -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>PDF PRODUCT GUIDE</span></div>
+  <h1>6. Colouring, Shapes, Matching, Cut &amp; Paste</h1>
+  <div class="spec">
+    <h3>Colouring pages</h3>
+    <div class="meta">Ages 2–7 · answer key: no</div>
+    <ul>
+      <li>One main subject, centred, filling 60–75% of the activity area. Age 2–3: one big object, no background.</li>
+      <li>All shapes <b>closed</b> (no gaps in outlines); outline weight and smallest area from §2.</li>
+      <li>Optional label under the picture in Andika ("apple"). Optional small colour reference in a corner (colour version, 30 mm).</li>
+      <li><b>Colour-by-number</b> (age 4+): max 4–6 colours, key at the bottom with crayon icons, numbers 12–14 pt inside each area.</li>
+    </ul>
+  </div>
+  <div class="spec">
+    <h3>Shapes</h3>
+    <div class="meta">Ages 2–5 · answer key: for "find the shape" pages</div>
+    <ul>
+      <li>Basic shapes first: circle, square, triangle, rectangle; then star, heart, oval, diamond (rhombus), pentagon, hexagon.</li>
+      <li>Each shape page: big traceable shape (80–100 mm), shape name in Andika, 2–3 real-life objects of that shape.</li>
+      <li>Shapes drawn geometrically accurate — a triangle must look like a triangle, not a rounded blob.</li>
+    </ul>
+  </div>
+  <div class="spec">
+    <h3>Matching (draw a line)</h3>
+    <div class="meta">Ages 2–7 · answer key: yes</div>
+    <ul>
+      <li>Two columns, 70+ mm apart. Pairs: age 2–3: 3 · age 4–5: 4–5 · age 6–7: 6–8.</li>
+      <li>A <b>connection dot</b> (4 mm) next to every item, facing the other column. Items in shuffled order.</li>
+      <li>Each item in an equal-size box; pictures from the same illustration set.</li>
+      <li>Variants: picture ↔ letter, picture ↔ shadow, number ↔ quantity, uppercase ↔ lowercase.</li>
+    </ul>
+  </div>
+  <div class="spec">
+    <h3>Cut &amp; paste</h3>
+    <div class="meta">Ages 3–7 · answer key: yes</div>
+    <ul>
+      <li>Activity (paste boxes) on the top 2/3; pieces to cut on the bottom 1/3, separated by a dashed cut line with ✂.</li>
+      <li>Pieces are simple squares/rectangles (min 30 mm for age 3–4) — no fiddly cutting around pictures.</li>
+      <li>Paste boxes slightly bigger (+3 mm) than the pieces. Mark with a dashed outline.</li>
+      <li>Grown-up note: "Children should use safety scissors with adult supervision."</li>
+    </ul>
+  </div>
+  <div class="ftr"><span>Gyaan Garden · PDF Product Guide</span><span>8</span></div>
+</section>
+
+<!-- 8. MAZES, PUZZLES, PATTERNS, MATHS, READING -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>PDF PRODUCT GUIDE</span></div>
+  <h1>7. Mazes, Puzzles, Patterns, Maths, Reading</h1>
+  <div class="spec">
+    <h3>Mazes</h3>
+    <div class="meta">Ages 3–7 · answer key: yes</div>
+    <ul>
+      <li>Path width: age 3–4: 15 mm · 4–5: 12 mm · 6–7: 8–10 mm. Walls 2.5–3 pt.</li>
+      <li>Start and finish shown with pictures (bee → flower) and the words START / FINISH.</li>
+      <li>Exactly one solution; test every maze before publishing.</li>
+    </ul>
+  </div>
+  <div class="spec">
+    <h3>Visual puzzles — odd one out · find &amp; circle · spot the difference · what's missing</h3>
+    <div class="meta">Ages 3–7 · answer key: yes</div>
+    <ul>
+      <li>Odd one out: 4 items per row, 1 different; one clear rule (colour, shape, type).</li>
+      <li>Spot the difference: two identical pictures stacked; age 4–5: 3 differences · 6–7: 5–7. Differences must be obvious in B&amp;W.</li>
+      <li>Find &amp; circle: show the target in a box at the top; 4–10 targets hidden among other items.</li>
+    </ul>
+  </div>
+  <div class="spec">
+    <h3>Patterns &amp; sorting</h3>
+    <div class="meta">Ages 3–6 · answer key: yes</div>
+    <ul>
+      <li>Patterns: AB (age 3–4) → AAB / ABC (age 5–6). Show 2 full repeats, then empty boxes to complete.</li>
+      <li>Sorting: 2 groups (age 3–4) → 3 groups (age 5–6); sort by size, colour, type or shape.</li>
+    </ul>
+  </div>
+  <div class="spec">
+    <h3>Early maths</h3>
+    <div class="meta">Ages 3–7 · answer key: yes</div>
+    <ul>
+      <li>Counting: objects in neat rows/groups (not scattered) up to 5 (age 3) / 10 (age 4–5) / 20 (age 6–7).</li>
+      <li>Addition/subtraction (age 5–7): picture sums first (🍎🍎 + 🍎 = ?), then numbers; results ≤ 10, later ≤ 20.</li>
+      <li>Answer boxes 15–20 mm square. Double-check every answer.</li>
+    </ul>
+  </div>
+  <div class="spec">
+    <h3>Early reading</h3>
+    <div class="meta">Ages 5–7 · answer key: where there are answers</div>
+    <ul>
+      <li>Beginning sounds, CVC words (cat, sun), sight words, simple sentences.</li>
+      <li>Words in Andika; one word per picture; avoid irregular spellings at first.</li>
+      <li>Sentence pages: max 1 short sentence per picture, 20–24 pt.</li>
+    </ul>
+  </div>
+  <div class="ftr"><span>Gyaan Garden · PDF Product Guide</span><span>9</span></div>
+</section>
+
+<!-- 9. FLASHCARDS, POSTERS, CERTIFICATES, BUNDLES -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>PDF PRODUCT GUIDE</span></div>
+  <h1>8. Flashcards, Posters, Certificates, Bundles</h1>
+  <div class="spec">
+    <h3>Flashcards</h3>
+    <div class="meta">Ages 2–7 · colour allowed</div>
+    <ul>
+      <li>Card layouts per page: <b>4 cards</b> (≈ 90 × 120 mm, age 2–4) or <b>8 cards</b> (≈ 63 × 88 mm, playing-card size, age 4+).</li>
+      <li>Dashed cut lines with ✂ and 5 mm gaps between cards; nothing important within 4 mm of each card edge.</li>
+      <li>Front: picture + word (Andika). Optional back pages, mirrored for double-sided printing — label them "Back – print on reverse".</li>
+      <li>Cards may use colour fills; keep a light border so cards look finished when cut.</li>
+    </ul>
+  </div>
+  <div class="spec">
+    <h3>Posters &amp; charts (alphabet chart, number chart, shapes chart)</h3>
+    <div class="meta">All ages · colour allowed · landscape allowed</div>
+    <ul>
+      <li>Single page, designed to be seen from 1–2 m: letters/numbers ≥ 20 mm, pictures ≥ 25 mm.</li>
+      <li>Brand palette only (Deep Green, Mustard, Cream); Cream (#F5EFE0) background allowed on posters only.</li>
+      <li>Logo and footer text still included; no Name line.</li>
+    </ul>
+  </div>
+  <div class="spec">
+    <h3>Certificates &amp; reward charts</h3>
+    <div class="meta">All ages</div>
+    <ul>
+      <li>Landscape certificate: "Well done, ______!" · "You finished [product]!" · date line · star or badge illustration.</li>
+      <li>Reward chart: 10–20 boxes (≥ 20 mm) for stickers or stars; title "I'm Growing!".</li>
+      <li>Decorative frame in brand green allowed; keep the centre white for writing.</li>
+    </ul>
+  </div>
+  <div class="spec">
+    <h3>Bundles &amp; workbooks</h3>
+    <div class="meta">Several packs combined</div>
+    <ul>
+      <li>One new cover for the bundle; inside, each pack keeps its own section divider page (pack name + colour icon).</li>
+      <li>One note for grown-ups and one contents page for the whole bundle; continuous page numbers.</li>
+      <li>One reward page, combined answer key at the end, one Terms page as the very last page.</li>
+      <li>Bundle price lower than buying the packs separately; say so on the cover badge ("Save 30%").</li>
+    </ul>
+  </div>
+  <div class="ftr"><span>Gyaan Garden · PDF Product Guide</span><span>10</span></div>
+</section>
+
+<!-- 10. VERSIONS, EXPORT, DELIVERY -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>PDF PRODUCT GUIDE</span></div>
+  <h1>9. Versions, Export &amp; Delivery</h1>
+  <h2>Which versions to make</h2>
+  <table>
+    <tr><th style="width:32%">Product type</th><th>PDF files</th></tr>
+    <tr><td class="k">Tracing / writing</td><td>4 files: A4 3-line · A4 4-line · Letter 3-line · Letter 4-line</td></tr>
+    <tr><td class="k">All other products</td><td>2 files: A4 · Letter</td></tr>
+  </table>
+  <h2>File names</h2>
+  <div class="box" style="font-family:Consolas,monospace;font-size:9pt">
+    gg-&lt;category&gt;-&lt;topic&gt;-&lt;age&gt;-&lt;size&gt;[-&lt;lines&gt;]-v&lt;n&gt;.pdf<br>
+    gg-alphabet-tracing-a-to-z-age3-5-a4-3line-v1.pdf<br>
+    gg-alphabet-tracing-a-to-z-age3-5-letter-4line-v1.pdf<br>
+    gg-colouring-farm-animals-age2-5-a4-v1.pdf
+  </div>
+  <h2>Export settings</h2>
+  <table>
+    <tr><th style="width:32%">Setting</th><th>Rule</th></tr>
+    <tr><td class="k">Artwork</td><td>Vector (SVG) wherever possible. Any raster image: <b>300 DPI at printed size</b>.</td></tr>
+    <tr><td class="k">Fonts</td><td>Embedded in the PDF (subset). Never rely on the customer having the fonts.</td></tr>
+    <tr><td class="k">Colour mode</td><td>RGB (correct for home and office printers).</td></tr>
+    <tr><td class="k">Page size</td><td>Exactly A4 or exactly US Letter — check in the PDF viewer's document properties.</td></tr>
+    <tr><td class="k">File size</td><td>Under <b>20 MB per PDF</b> (works on every platform, including Etsy).</td></tr>
+    <tr><td class="k">PDF properties</td><td>Title = product name · Author = Gyaan Garden · Subject = age band &amp; skill.</td></tr>
+    <tr><td class="k">Flattened</td><td>No layers, no editable form fields, no hidden objects.</td></tr>
+    <tr><td class="k">Password</td><td>None (passwords annoy buyers). Protection comes from the license, footer and terms page.</td></tr>
+  </table>
+  <h2>Delivery package</h2>
+  <ul>
+    <li>Zip all versions into one file: <b>gg-&lt;product&gt;-v1.zip</b> (e.g. 4 tracing PDFs).</li>
+    <li>If the zip is over 20 MB, upload the PDFs separately instead.</li>
+    <li>The listing says exactly which files are included, page counts and sizes.</li>
+    <li>Store the final files in <span class="small">03_Products/Age_&lt;n&gt;/&lt;area&gt;/Final_PDFs/</span>; never overwrite — new version = v2, old version to 99_Archive.</li>
+  </ul>
+  <h2>Updates</h2>
+  <p>If a mistake is found after sale: fix it, export <b>v2</b>, replace the file on the store (buyers can re-download),
+     and note the change in the product folder.</p>
+  <div class="ftr"><span>Gyaan Garden · PDF Product Guide</span><span>11</span></div>
+</section>
+
+<!-- 11. LISTING IMAGES -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>PDF PRODUCT GUIDE</span></div>
+  <h1>10. Listing Images</h1>
+  <p>Every product needs a small set of images for the store and social media. Save them in
+     <span class="small">02_Marketing/Product_Mockups/&lt;product&gt;/</span>.</p>
+  <table>
+    <tr><th style="width:30%">Image</th><th>Size</th><th>Contents</th></tr>
+    <tr><td class="k">1. Main image</td><td>2000 × 2000 px (square)</td><td>Cover + 2–3 fanned pages, product name, age badge, page count.</td></tr>
+    <tr><td class="k">2–4. Preview pages</td><td>2000 × 2000 px</td><td>Real pages at readable size, with a light <b>"PREVIEW · © Gyaan Garden"</b> watermark.</td></tr>
+    <tr><td class="k">5. What's included</td><td>2000 × 2000 px</td><td>Thumbnails of all pages + list: versions, sizes, line styles, page count.</td></tr>
+    <tr><td class="k">6. In use (optional)</td><td>2000 × 2000 px</td><td>Page on a table with crayons / in a laminated sleeve (mockup).</td></tr>
+    <tr><td class="k">Pinterest pin</td><td>1000 × 1500 px (2:3)</td><td>Big title text, 1–2 pages, website at the bottom. 3–5 pins per product.</td></tr>
+    <tr><td class="k">Instagram post</td><td>1080 × 1350 px (4:5)</td><td>One page or a carousel of 3–5 pages.</td></tr>
+  </table>
+  <h2>Rules</h2>
+  <ul>
+    <li>Every large page preview carries a light <b>“PREVIEW · © Gyaan Garden”</b> mark: centred, rotated −35°, Nunito ExtraBold, Deep Green at ~16% opacity. Never inside the sold PDF.</li>
+    <li>Text on images readable on a phone; maximum one headline + one badge row per image.</li>
+    <li>Cream (#F5EFE0) or white backgrounds; Mustard or Deep Green for badges.</li>
+    <li>Horizontal logo (colour) on white/cream only — see Brand Guidelines §2.</li>
+    <li>Mockup photos or templates must be licensed for commercial use — log them in the license tracker.</li>
+  </ul>
+  <h2>Listing text (checklist)</h2>
+  <ul>
+    <li>Title: what + who + format — e.g. "Alphabet Tracing Worksheets A–Z · Ages 3–5 · Printable PDF".</li>
+    <li>First lines: the benefit for the child, then what's included.</li>
+    <li>Included files, page count, A4 / Letter, 3-line / 4-line.</li>
+    <li>License &amp; terms snippet from <span class="small">05_Copyright_Notices_and_Snippets.txt</span> (section D).</li>
+    <li>"Digital product — no physical item will be shipped."</li>
+  </ul>
+  <div class="ftr"><span>Gyaan Garden · PDF Product Guide</span><span>12</span></div>
+</section>
+
+<!-- 12. QUALITY CHECKLIST -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>PDF PRODUCT GUIDE</span></div>
+  <h1>11. Quality Checklist</h1>
+  <p>Tick every box before a product goes on sale. One mistake can mean refunds and bad reviews.</p>
+  <div class="two">
+    <div>
+      <h2>Content</h2>
+      <ul class="check">
+        <li>Spelling checked (British inside the product)</li>
+        <li>Every letter, number and count is correct</li>
+        <li>Pictures match their letter sound / word</li>
+        <li>Stroke-order arrows and start dots correct</li>
+        <li>Every maze/puzzle solved; answer key matches</li>
+        <li>Instructions ≤ 8 words, start with an action</li>
+        <li>Age band suits the difficulty</li>
+      </ul>
+      <h2>Design</h2>
+      <ul class="check">
+        <li>Everything inside the 12 mm safe margin</li>
+        <li>Fonts: Baloo 2 / Nunito / Andika only</li>
+        <li>Sizes &amp; line weights from §2 for this age</li>
+        <li>One illustration style throughout</li>
+        <li>Footer logo + text + page number on activity pages</li>
+        <li>Cover, grown-ups note, terms page present</li>
+        <li>Page order as in §4</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Print test</h2>
+      <ul class="check">
+        <li>Printed on A4 at Actual size / 100%</li>
+        <li>Letter version checked at 100% (or printed)</li>
+        <li>Printed in black &amp; white — still clear</li>
+        <li>Lines and dashes visible, not too faint</li>
+        <li>A child (or adult) actually tried one page</li>
+      </ul>
+      <h2>Technical</h2>
+      <ul class="check">
+        <li>All versions exported (2 or 4 files)</li>
+        <li>File names follow the pattern</li>
+        <li>Fonts embedded; images 300 DPI</li>
+        <li>Each PDF under 20 MB</li>
+        <li>PDF title &amp; author set</li>
+        <li>Opened on phone + computer — no errors</li>
+      </ul>
+      <h2>Legal &amp; listing</h2>
+      <ul class="check">
+        <li>Every asset logged in the license tracker</li>
+        <li>AI-assisted design disclosed where required</li>
+        <li>Listing previews carry the PREVIEW mark</li>
+        <li><b>PDF Quality Audit passed: APPROVED</b></li>
+        <li>Listing lists files, pages, sizes &amp; license</li>
+        <li>Final files saved in the area's Final_PDFs/</li>
+      </ul>
+    </div>
+  </div>
+  <div class="box" style="margin-top:8px">Keep this guide next to the Brand Guidelines. If a rule changes, update this guide first
+    (source: <span class="small">03_Products/Templates/Source/</span>), then apply it to new products.</div>
+  <div class="ftr"><span>Gyaan Garden · PDF Product Guide</span><span>13</span></div>
+</section>
+
+<!-- 12. FREE SAMPLES & APPROVAL -->
+<section class="page">
+  <div class="hdr"><b>GYAAN GARDEN</b><span>PDF PRODUCT GUIDE</span></div>
+  <h1>12. Free Samples &amp; Approval to Sell <span class="new">NEW</span></h1>
+  <h2>Free sample PDF</h2>
+  <table>
+    <tr><th style="width:30%">Item</th><th>Rule</th></tr>
+    <tr><td class="k">Content</td><td>Cover (badge “Free sample”), contents, about 6 chapters from across the book (easy → harder), Thank-you + Terms. About 9 pages.</td></tr>
+    <tr><td class="k">Ribbon</td><td><b>“FREE SAMPLE”</b> on every page, top-right corner at 45°: Mustard band, thin Deep Green border top and bottom, Nunito ExtraBold 9.5 pt Deep Green, wide letter spacing. Clear of the title and activity; skill chip hidden.</td></tr>
+    <tr><td class="k">Footer</td><td>© 2026 Gyaan Garden · Free for personal &amp; classroom use · gyaangarden.com</td></tr>
+    <tr><td class="k">Files</td><td>A4 + Letter, <span class="small">gg-&lt;product&gt;-free-sample-&lt;age&gt;-&lt;size&gt;-v&lt;n&gt;.pdf</span> in <span class="small">03_Products/Freebies/&lt;Product&gt;_Sample/</span>. Rebuild it from every new paid version.</td></tr>
+  </table>
+  <h2>Approval to sell</h2>
+  <div class="box"><b>Only APPROVED products go on sale.</b> Every PDF (A4, Letter and free sample) is reviewed with the
+    <b>PDF Quality Audit</b> — <span class="small">01_Brand/Brand_Guidelines/Gyaan_Garden_PDF_Quality_Audit_Checklist.md</span>.</div>
+  <table>
+    <tr><th style="width:30%">Step</th><th>What to do</th></tr>
+    <tr><td class="k">1. Audit</td><td>Inspect every page (not a sample), score it, fill the issue table with page numbers and severity.</td></tr>
+    <tr><td class="k">2. Fix</td><td>Fix the issues in a new version (v<i>n</i>+1), re-render and re-check the changed pages.</td></tr>
+    <tr><td class="k">3. Status</td><td>Exactly one: APPROVED · APPROVED WITH MINOR FIXES · REVISION REQUIRED · REJECTED.</td></tr>
+    <tr><td class="k">4. Save</td><td><span class="small">Audit_Report_&lt;product&gt;_v&lt;n&gt;.md</span> in the product folder; older reports and versions to 99_Archive.</td></tr>
+    <tr><td class="k">5. Sell</td><td>Only with status <b>APPROVED</b>: upload the zip / PDFs, free sample and listing images.</td></tr>
+  </table>
+  <div class="ftr"><span>Gyaan Garden · PDF Product Guide</span><span>14</span></div>
+</section>
+
+<script>
+  // Overflow check: flags any page whose content runs into the footer.
+  const bad = [];
+  document.querySelectorAll('.page').forEach((p, i) => {
+    const f = p.querySelector('.ftr');
+    if (!f) return;
+    const limit = f.getBoundingClientRect().top - 2;
+    let maxBottom = 0;
+    for (const c of p.children) {
+      if (c === f) continue;
+      maxBottom = Math.max(maxBottom, c.getBoundingClientRect().bottom);
+    }
+    if (maxBottom > limit) bad.push(i + 1);
+  });
+  document.body.setAttribute('data-overflow', bad.join(',') || 'none');
+</script>
+</body>
+</html>

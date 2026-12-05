@@ -1,24 +1,32 @@
 GYAAN GARDEN — TERMS PAGE (insert as the LAST page of every PDF)
 =====================================================================
 Use this short version inside products. Layout: A4/Letter, heading in
-Baloo 2 ExtraBold (#18552E), body in Nunito, horizontal logo on top,
+Baloo 2 ExtraBold (Deep Green #2F5D3A), body in Nunito, horizontal logo on top,
 plenty of white space. Replace {PRODUCT NAME} for each product.
+Icons: the brand fonts have no emoji, so never type emoji. Where you see
+[icon: …] below, place a small drawn icon (6–8 mm, flat, brand colours):
+  heart = Deep Green #2F5D3A · tick = Deep Green #2F5D3A in a circle ·
+  cross = #B3261E in a circle · sprout = Mustard #D9A441 + Deep Green.
+If the product uses other clipart, mockups or fonts, add them to CREDITS
+from 06_Clipart_and_Font_License_Tracker.csv.
+Ready-made icons: 01_Brand/Icons/icon-heart.svg, icon-tick.svg,
+icon-cross.svg, icon-sprout.svg.
 ---------------------------------------------------------------------
 
 
-Thank You! 💚
+Thank You!  [icon: green heart]
 
 Thank you for choosing {PRODUCT NAME} by Gyaan Garden.
 We hope your little learner enjoys every page!
 
 
-✅ YOU MAY
+[icon: green tick]  YOU MAY
   • Print unlimited copies for your own children or your own classroom
   • Laminate pages for reuse
   • Share with your own students through a private, password-protected
     platform
 
-❌ YOU MAY NOT
+[icon: red cross]  YOU MAY NOT
   • Share, upload or forward this file to others
   • Resell, redistribute or sell printed copies
   • Remove the Gyaan Garden name or copyright notice
@@ -30,7 +38,7 @@ our store instead.
 Full Terms of Use: www.gyaangarden.com/terms
 
 
-LET'S STAY CONNECTED 🌱
+LET'S STAY CONNECTED  [icon: sprout]
   Instagram  @gyaangarden
   Pinterest  gyaangarden
   Facebook   Gyaan Garden
@@ -42,7 +50,8 @@ We'd love to see your little learners in action — tag @gyaangarden!
 
 CREDITS
   Fonts: Baloo 2, Nunito & Andika (SIL Open Font License)
-  Illustrations: [LIST CLIPART ARTISTS / SOURCES — see license tracker]
+  Illustrations: Original Gyaan Garden illustrations (made with Claude,
+  AI-assisted). No third-party clipart.
 
 © 2026 Gyaan Garden. All rights reserved.
 Gyaan Garden — Where Knowledge Grows
