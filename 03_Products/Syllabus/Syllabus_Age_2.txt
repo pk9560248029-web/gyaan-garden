@@ -1,0 +1,101 @@
+GYAAN GARDEN — SYLLABUS FOR AGE 2 (24–36 months)
+=====================================================================
+
+WHAT A 2-YEAR-OLD CAN DO
+  - Holds a crayon in a fist, scribbles, tries straight lines
+  - Learning names of colours, animals and everyday things
+  - Short attention span: 2–5 minutes per activity
+  -> 1–2 big things per page, no background, thick lines
+
+LEARNING AREAS (folder = area, in sequence)   * = best seller
+---------------------------------------------------------------------
+
+  [BASICS]
+  01_Pre-Writing_Lines             Standing line, sleeping line, zig-zag, wave, circle, spiral
+  02_Colours                       Red, yellow, blue, green; later orange, pink, purple, brown
+  03_Shapes                        Circle, square, triangle only (others from age 3)
+  04_Animals                       Cow, dog, cat, hen, goat, horse; later lion, elephant, monkey, tiger
+  05_Fruits_and_Vegetables         Apple, banana, mango, orange, grapes; carrot, tomato, potato, peas
+  06_Body_Parts                    Eyes, nose, ears, mouth, hands, feet, hair
+  07_Counting_1-3                  Counting 1, 2, 3; 'one' vs 'many'
+  08_Concepts_Big_Small_Same       Big and small, same and different
+
+  [THINKING SKILLS]
+  09_Opposites                     Hot/cold, up/down, in/out, open/closed, day/night *
+  10_Positions_In_On_Under         In, on, under (cat and box)
+  11_Shadow_Matching               Match a picture to its shadow *
+  12_Easy_Puzzles                  2-3 piece puzzles
+  13_I_Spy                         Looking carefully, finding objects
+  14_Sorting                       Sort by colour or by type
+  15_Patterns                      Simple AB colour patterns (red-blue-red-blue)
+
+  [HAND SKILLS]
+  16_Dot_Marker_Pages              Hand and finger control *
+  17_Sticker_Pages                 Pincer grip, placing *
+  18_Play-Dough_Mats               Hand strength, shapes, counting *
+  19_Paper_Tearing_and_Gluing      Hand coordination
+
+  [WORLD AROUND ME]
+  20_Plants_and_Garden             Flower, tree, leaf, seed, sun, watering can
+  21_Insects_and_Bugs              Butterfly, bee, ladybug, ant, caterpillar
+  22_Birds                         Parrot, crow, pigeon, peacock, sparrow, duck
+  23_Sea_Animals                   Fish, octopus, whale, crab, turtle, starfish
+  24_Weather                       Sun, rain, cloud, wind
+  25_Things_at_Home                Cup, spoon, plate, bed, chair, ball, toothbrush
+  26_Clothes                       Shirt, cap, shoes, socks, umbrella, sweater
+
+  [DAILY LIFE & EMOTIONS]
+  27_Feelings                      Happy, sad, angry, scared *
+  28_Daily_Routines                Brush teeth, wash hands, bath, eat, sleep *
+
+  [SEASONAL & CULTURE]
+  29_Festivals                     Diwali, Holi, Raksha Bandhan, Janmashtami, Christmas, Eid, Pongal/Onam *
+  30_Nursery_Rhymes                Twinkle Twinkle, Johny Johny, Baa Baa Black Sheep, 'Machhli Jal Ki Rani' *
+
+  [WORLD AROUND ME]
+  31_Vehicles                      Car, bus, train, bike, aeroplane, boat
+
+12-MONTH PLAN (one printable pack per month)
+---------------------------------------------------------------------
+  Month  1  Lines          Pre-Writing Paths                          area 01
+  Month  2  Colours 1      Red, Yellow & Blue                         area 02
+  Month  3  Shapes         Circle, Square, Triangle                   area 03
+  Month  4  Farm animals   Farm Animals                               area 04
+  Month  5  Fruits         Fruits                                     area 05
+  Month  6  Colours 2      Green, Orange & Pink                       area 02
+  Month  7  Body parts     My Face, My Body                           area 06
+  Month  8  Counting 1-3   Count 1-2-3                                area 07
+  Month  9  Big & small    Big & Small                                area 08
+  Month 10  Vehicles       Vroom Vroom Vehicles                       area 31
+  Month 11  Wild animals   Wild Animals                               area 04
+  Month 12  Review         My First Year Workbook (bundle of all packs) area -
+  Seasonal: Festival packs (area 29) 3–4 weeks before each festival
+
+AGE 2 DESIGN RULES
+---------------------------------------------------------------------
+  - 1 item per page, picture 100–120 mm
+  - Colouring outline 4–5 pt; smallest colour area 15 mm
+  - Instruction max 5–6 words: 'Colour the apple.'
+  - No Name line; one short tip for the grown-up on each page
+  - Full rules: 03_Products/Templates/Gyaan_Garden_PDF_Product_Guide_v1.pdf
+
+DO NOT (at age 2)
+---------------------------------------------------------------------
+  - A–Z letter tracing (start at age 3–4; at 2, only SHOW letters)
+  - Small dots or thin tracing lines
+  - Many items on one page
+  - Scissor activities without an adult
+
+START HERE (recommended first products)
+---------------------------------------------------------------------
+  1. 01_Pre-Writing_Lines  – most important skill at age 2, few illustrations
+  2. 18_Play-Dough_Mats    – easy to make, best seller for ages 2–4
+  3. 16_Dot_Marker_Pages   – covers colours, shapes and animals in one pack
+  4. 29_Festivals          – next upcoming festival
+
+HOW TO USE THIS SYLLABUS IN THIS REPO
+---------------------------------------------------------------------
+  Each pack gets its own product folder: 03_Products/Age_2/<Product>/
+  (e.g. Age_2/Line_Tracing/ = area 01) with Source/, Final_PDFs/, Mockups/,
+  README.txt and the latest Audit_Report. Track progress in
+  03_Products/Syllabus/Product_Roadmap.md.
