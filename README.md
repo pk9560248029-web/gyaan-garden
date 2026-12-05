@@ -22,6 +22,9 @@ This folder holds files, not code. Paid product PDFs are never uploaded to GitHu
    Every finished PDF must pass this page-by-page audit (scores, issue table, fixes re-checked, one final status).
    Only a PDF marked **APPROVED** goes on sale. Update the product details (product, age, paper size) for each review.
 
+5. **SELLING (after APPROVED)** — `04_Business/Launch_Checklist.md`
+   Upload the zip (A4 + US Letter), listing text, Instamojo settings, test purchase, Instagram posts.
+
 Older versions (Brand Guidelines v3.2–v3.4, Product Guide v1–v1.2, original SVG logos) are in `99_Archive/`.
 
 ## Folder structure
@@ -33,14 +36,19 @@ Older versions (Brand Guidelines v3.2–v3.4, Product Guide v1–v1.2, original 
   Logos/                 SVG_Vector, PNG_White_Background, PNG_Transparent,
                          Black_and_White, Icon_and_Favicon
 02_Marketing/
-  Etsy/<product>/                   Etsy listing images + listing text
-  Website/<product>/                Website product images + product text
-  Product_Mockups/                  General mockup templates (shared by all products)
+  Etsy/<product>/                   Etsy listing images + Listing_Text.md
+  Website/<product>/                Website product images + Listing_Text.md (Instamojo)
+  Website/Instamojo_Store/          Store setup record, page texts, kids theme script (Store → Scripts)
+  Instagram/                        Instagram_Guide.md (profile, captions, posting order) + Ads_Guide.md (ad log, rules)
+  Video/<product>_Reel/             Reels: MP4s, build scripts, English + Hindi voiceover scripts
+  Freebie_and_Email_List.md         Giving away free samples, email list rules
+  Product_Mockups/                  General mockup templates (shared by all products), see README
   Reference/Competitor_Listings/    Other sellers' images: reference only, never on GitHub
 03_Products/
   Illustrations/colour/  "Garden Friends" illustrations (gg-<name>.svg), Gyaan Garden house style
   Illustrations/outline/ Same set as outlines for colouring pages
   Illustrations/garden_friends.py   Drawing library + style rules; place(name, cx, cy, size) in mm
+  Syllabus/              Syllabus_Age_2.txt (31 learning areas, 12-month plan) + Product_Roadmap.md (status of every pack)
   Templates/             PDF Product Guide + Source/
   Age_<n>/<Product>/     One folder per product, e.g. Age_2/Line_Tracing/
     Source/              Current build scripts + fonts only (old drafts go to 99_Archive)
@@ -52,6 +60,12 @@ Older versions (Brand Guidelines v3.2–v3.4, Product Guide v1–v1.2, original 
 04_Business/
   Legal_and_Terms/       Terms of use, PDF terms page, refund, privacy,
                          copyright snippets, clipart & font licence tracker
+  Launch_Checklist.md    Every step from APPROVED PDF to live product + test purchase
+  Pricing_Guide.md       Prices (India ₹ / international $), discounts, bundles
+  Selling_Platforms_and_Payments.md   Instamojo, Etsy, Gumroad, Payhip, Topmate, SuperProfile; tax records
+  Customer_Support_Templates.md       Ready replies (missing file, sizes, refunds, sharing) + refunds log
+  Website_and_Domain_Plan.md          Make www.gyaangarden.com and /terms work (still a parked page)
+  Backup_Final_PDFs.md   Paid PDFs are not on GitHub: keep 2 backups
 99_Archive/              Old versions. Never delete, never overwrite: move here instead.
   Brand_Guidelines_v3.2/, v3.3/, v3.4/
   PDF_Product_Guide_v1/, v1.1/, v1.2/
@@ -75,6 +89,10 @@ Older versions (Brand Guidelines v3.2–v3.4, Product Guide v1–v1.2, original 
 - File names: `gg-<category>-<topic>-<age>-<size>[-<lines>]-v<n>.pdf`
 - New version = new file (`v2`); the old one goes to `99_Archive/`.
 - Log every font, clipart or mockup in `04_Business/Legal_and_Terms/06_Clipart_and_Font_License_Tracker.csv`.
+- Stores get the **zip with both sizes**, never one PDF. Back up every APPROVED file (`04_Business/Backup_Final_PDFs.md`).
+- Website and ads may add playful accents (Sun Yellow #FFC928, Leaf Green #78B82A) to the master palette; PDFs use the master palette only.
+- Older brand notes (Brand Guidelines v3.2, the Claude brand skill) list Primary Green #18552E and Accent Yellow #FFC928 as main colours: that palette is **replaced** by the master palette above.
+- The store theme loads the logo and illustrations from this public repo (via jsDelivr): don't rename or move the files listed in `02_Marketing/Website/Instamojo_Store/README.md`.
 
 ## Contact
 www.gyaangarden.com · hello.gyaangarden@gmail.com · Instagram @gyaangarden · Pinterest gyaangarden · Facebook Gyaan Garden

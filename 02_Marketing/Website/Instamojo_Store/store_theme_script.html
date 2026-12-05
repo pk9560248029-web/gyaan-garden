@@ -1,0 +1,76 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style id="gg-kids-theme">
+:root{--gg-green:#2F5D3A;--gg-leaf:#78B82A;--gg-mustard:#D9A441;--gg-sun:#FFC928;--gg-orange:#F28C18;--gg-cream:#FFF8E8;--gg-mint:#EAF4DF;--gg-ink:#2B2B2B;--gg-cdn:url(x)}
+body,.pageLayout,.pageLayout *{font-family:'Nunito',system-ui,sans-serif}
+.pageLayout,[color-customisation=page-bg]{background:var(--gg-cream)!important}
+[color-customisation=page-body-text]{color:var(--gg-ink)!important}
+/* headings */
+h1,h2,h3,.section-heading,[color-customisation=banner-heading]{font-family:'Baloo 2',cursive!important;letter-spacing:.2px}
+h2.section-heading{color:var(--gg-green)!important;font-weight:800!important;font-size:2.1rem!important;position:relative;padding-bottom:14px}
+h2.section-heading:after{content:"";display:block;width:90px;height:12px;margin:8px auto 0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 12'%3E%3Cpath d='M2 6 Q 9.5 0 17 6 T 32 6 T 47 6 T 62 6 T 77 6 T 88 6' fill='none' stroke='%23D9A441' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center}
+.image-and-text-2 h2.section-heading:after{margin-left:0}
+/* header */
+[color-customisation=header-bg]{background:#fff!important}
+div.fixed.bg-navbar-navBg{border-bottom:4px dashed var(--gg-mustard)!important;box-shadow:0 4px 14px rgba(47,93,58,.08)!important}
+[color-customisation=header-links],.text-navbar-textColor{color:var(--gg-green)!important;font-weight:800!important}
+a.font-medium.text-20.text-navbar-textColor,a.flex.flex-2.justify-center{font-size:0!important;color:transparent!important;display:block!important;width:170px;min-width:150px;height:56px;background:url(https://cdn.jsdelivr.net/gh/pk9560248029-web/gyaan-garden@master/01_Brand/Logos/SVG_Vector/gyaan-garden-logo-horizontal.svg) no-repeat left center/contain}
+a.flex.flex-2.justify-center{background-position:center;align-self:center;height:48px}
+/* buttons */
+a.bg-theme,button.bg-theme,.bg-theme.rounded{background:var(--gg-green)!important;border-color:var(--gg-green)!important}
+a.bg-theme{border-radius:999px!important;font-family:'Baloo 2',cursive!important;font-weight:700!important;font-size:1.1rem!important;box-shadow:0 5px 0 #1e3d26!important;transition:transform .15s,box-shadow .15s}
+a.bg-theme:hover{transform:translateY(-3px);box-shadow:0 8px 0 #1e3d26!important;background:#3a7448!important}
+a.bg-theme:active{transform:translateY(3px);box-shadow:0 2px 0 #1e3d26!important}
+/* hero banner */
+.carousel-track a.bg-cover{display:block!important;background-color:#E3F1D3!important;background-image:
+ var(--gg-sun-img),var(--gg-cloud-img),var(--gg-butterfly-img),var(--gg-bee-img),var(--gg-flower-img),var(--gg-flower-img),var(--gg-ankur-img),
+ radial-gradient(ellipse 60% 42% at 50% 108%,#CFE7B4 98%,transparent 100%),
+ linear-gradient(180deg,#FFF3C9 0%,#E9F5DC 100%)!important;
+ background-size:110px,120px,90px,70px,80px,64px,90px,100% 100%,100% 100%!important;
+ background-position:6% 14%,95% 8%,82% 70%,16% 74%,4% 96%,96% 96%,26% 98%,center,center!important;
+ background-repeat:no-repeat!important;border-radius:0 0 40px 40px}
+[color-customisation=banner-heading]{color:var(--gg-green)!important;font-weight:800!important;text-shadow:3px 3px 0 #fff}
+[color-customisation=banner-subHeading]{color:var(--gg-ink)!important;font-weight:700!important;font-size:1.25rem!important;background:var(--gg-sun);width:fit-content;padding:6px 20px;border-radius:999px;transform:rotate(-1.5deg);box-shadow:0 4px 0 var(--gg-mustard)}
+.carousel-track a.bg-cover img{display:none!important}
+.carousel-track a.bg-cover .absolute.top-0{background:transparent!important}
+/* about card */
+.text-container.layout-container.container{background:#fff;border:3px dashed var(--gg-leaf);border-radius:32px;margin-top:28px!important;margin-bottom:28px!important;position:relative;max-width:1000px;padding-left:28px;padding-right:28px}
+.text-container.layout-container.container:before,.text-container.layout-container.container:after{content:"";position:absolute;width:76px;height:76px;background:var(--gg-bee-img) no-repeat center/contain}
+.text-container.layout-container.container:before{top:-30px;left:-14px;transform:rotate(-10deg)}
+.text-container.layout-container.container:after{bottom:-26px;right:-10px;background-image:var(--gg-snail-with-shell-img)}
+/* product cards */
+div[class*="shadow-productCard"]{border-radius:24px!important;border:3px solid #E5EFD8!important;overflow:hidden;box-shadow:0 6px 0 #DCEBC8!important;transition:transform .2s,box-shadow .2s}
+div[class*="shadow-productCard"]:hover{transform:translateY(-6px) rotate(-1deg);box-shadow:0 12px 0 #C7DFAA!important;border-color:var(--gg-leaf)!important}
+div[class*="shadow-productCard"] img{border-radius:16px}
+[class*="text-productCardTitle"]{font-family:'Baloo 2',cursive!important;color:var(--gg-green)!important;font-weight:700!important}
+/* image & text */
+.image-and-text-2{background:var(--gg-mint);border-radius:40px;max-width:1180px;margin:20px auto!important;padding-left:20px;padding-right:20px}
+.image-and-text-2 img{border-radius:24px;box-shadow:0 8px 0 #CFE2B8}
+/* trust badges */
+.trustBanner{background:transparent!important}
+.trustBanner svg{color:var(--gg-green);background:var(--gg-sun);border-radius:50%;padding:10px;width:62px!important;height:62px!important;box-shadow:0 4px 0 var(--gg-mustard)}
+.trustBanner .text-label{font-family:'Baloo 2',cursive!important;font-weight:700;color:var(--gg-green)!important;font-size:1.05rem!important}
+/* footer */
+.footer-parent,[color-customisation=footer-bg]{background:var(--gg-green)!important;position:relative;margin-top:46px}
+.footer-parent:before{content:"";position:absolute;left:0;right:0;top:-38px;height:40px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 40' preserveAspectRatio='none'%3E%3Cpath d='M0 40 C150 0 300 0 450 22 S750 44 900 18 S1100 0 1200 14 V40Z' fill='%232F5D3A'/%3E%3C/svg%3E") no-repeat center/100% 100%}
+[color-customisation=footer-heading]{font-family:'Baloo 2',cursive!important;color:var(--gg-sun)!important;font-weight:800!important}
+[color-customisation=footer-links]{color:#F4F0E0!important}
+.footer-parent svg{color:#FFC928!important;opacity:1!important}
+.footer-parent a:hover{color:#FFC928!important}
+</style>
+<script>
+(function(){
+ var B='https://cdn.jsdelivr.net/gh/pk9560248029-web/gyaan-garden@master/';
+ var I=B+'03_Products/Illustrations/colour/gg-';
+ var r=document.documentElement.style;
+ ['sun','cloud','butterfly','bee','flower','ankur','snail-with-shell'].forEach(function(n){r.setProperty('--gg-'+n+'-img','url('+I+n+'.svg)')});
+ var SHOW=B+'02_Marketing/Website/Pre-Writing_Lines/gg-prewriting-lines-listing-07-complete-showcase.webp';
+ function fix(){
+  document.querySelectorAll('span').forEach(function(s){if(s.textContent.trim()==='Shipping in India'){s.textContent='Instant Digital Download';}});
+  document.querySelectorAll('a.font-medium.text-20, a.flex.flex-2.justify-center').forEach(function(a){a.setAttribute('aria-label','Gyaan Garden home');});
+  document.querySelectorAll('.image-and-text-2 img').forEach(function(i){if(/demostores/.test(i.src)){i.src=SHOW;i.alt='Pre-Writing Lines workbook pages';}});
+ }
+ fix();document.addEventListener('DOMContentLoaded',fix);
+ var t;new MutationObserver(function(){clearTimeout(t);t=setTimeout(fix,50)}).observe(document.documentElement,{childList:true,subtree:true});
+})();
+</script>

@@ -1,5 +1,5 @@
 GYAAN GARDEN — PRIVACY POLICY
-Effective date: 1 December 2026
+Effective date: 5 December 2026
 ---------------------------------------------------------------------
 
 Gyaan Garden ("we", "us") respects your privacy. This policy explains
@@ -13,8 +13,8 @@ freebie, or join our email list, and how we use it.
   - Order details (products purchased, price, date).
   - Messages you send us.
 We DO NOT collect or store your card or bank details — payments are
-processed securely by our payment providers ([PAYHIP / PAYPAL / STRIPE /
-RAZORPAY — keep the ones you use]).
+processed securely by our payment provider, Instamojo (UPI, cards,
+net banking and wallets).
 Our products are bought by adults. We do not knowingly collect personal
 information from children.
 
@@ -30,9 +30,10 @@ information from children.
 3. WHO WE SHARE IT WITH
 We never sell your information. We share only what is needed with
 trusted services that help us run the shop:
-  - Store / checkout platform: [PAYHIP / ETSY / OTHER]
-  - Payment providers: [PAYPAL / STRIPE / RAZORPAY]
-  - Email newsletter service: [MAILERLITE / OTHER]
+  - Store / checkout platform: Instamojo (gyaangarden.myinstamojo.com)
+  - Payment provider: Instamojo
+  - Email newsletter service: none yet. We will name it here before
+    we send any newsletter.
 These services handle your data under their own privacy policies.
 
 
