@@ -3,8 +3,8 @@
 Brand kit, product rules and business documents for **Gyaan Garden**, a store of
 printable educational worksheets (PDF) for children aged 2–7, for parents and teachers.
 
-This folder holds files, not code. Paid product PDFs are never uploaded to GitHub
-(see `.gitignore`).
+This folder holds files, not code. The current paid PDFs (Final_PDFs) are on GitHub (decision 5 Dec 2026). Free samples, archived
+paid versions and drafts stay local (see `.gitignore`).
 
 ## Start here
 0. **MASTER INSTRUCTION (highest priority)** — `01_Brand/Brand_Guidelines/Gyaan_Garden_Master_PDF_Instruction.md`
@@ -52,7 +52,7 @@ Older versions (Brand Guidelines v3.2–v3.4, Product Guide v1–v1.2, original 
   Templates/             PDF Product Guide + Source/
   Age_<n>/<Product>/     One folder per product, e.g. Age_2/Line_Tracing/
     Source/              Current build scripts + fonts only (old drafts go to 99_Archive)
-    Final_PDFs/          ONLY the current version of each PDF/zip (older versions go to 99_Archive)
+    Final_PDFs/          ONLY the current version of each PDF/zip, on GitHub (older versions go to 99_Archive, local)
     Audit_Report_<product>_v<n>.md   Latest quality audit only
     Mockups/             Page previews and mockups for this product
   Freebies/<Product>_Sample/        Free sample PDFs, e.g. Freebies/Line_Tracing_Sample/
@@ -65,7 +65,7 @@ Older versions (Brand Guidelines v3.2–v3.4, Product Guide v1–v1.2, original 
   Selling_Platforms_and_Payments.md   Instamojo, Etsy, Gumroad, Payhip, Topmate, SuperProfile; tax records
   Customer_Support_Templates.md       Ready replies (missing file, sizes, refunds, sharing) + refunds log
   Website_and_Domain_Plan.md          Make www.gyaangarden.com and /terms work (still a parked page)
-  Backup_Final_PDFs.md   Paid PDFs are not on GitHub: keep 2 backups
+  Backup_Final_PDFs.md   Keep 2 private backups of paid PDFs and free samples
 99_Archive/              Old versions. Never delete, never overwrite: move here instead.
   Brand_Guidelines_v3.2/, v3.3/, v3.4/
   PDF_Product_Guide_v1/, v1.1/, v1.2/

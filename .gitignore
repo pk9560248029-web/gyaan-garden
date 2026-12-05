@@ -1,9 +1,8 @@
 # Python cache (illustrations.py helper)
 __pycache__/
 
-# Product PDFs (paid pack + free sample) stay on this computer only (not on GitHub)
-03_Products/**/Final_PDFs/*.pdf
-03_Products/**/Final_PDFs/*.zip
+# Current paid PDFs/zips in Final_PDFs ARE on GitHub (Pankaj's decision, 5 Dec 2026).
+# Free samples stay on this computer only:
 03_Products/Freebies/**/*.pdf
 03_Products/Freebies/**/*.zip
 
