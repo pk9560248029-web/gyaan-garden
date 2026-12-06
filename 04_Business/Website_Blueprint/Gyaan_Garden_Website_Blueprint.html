@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gyaan Garden Website Blueprint</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE  work document: a store blueprint the owner and a developer will act on
+   IDEA   a garden plan: the site is laid out like beds and paths, growing in three seasons
+   PICTURE the three-phase roadmap drawn as a growing garden bed, plus real wireframes below
+   COLOUR Gyaan Garden brand: Deep Green #2F5D3A, Mustard #D9A441 (shapes only), Cream #F5EFE0, white
+   TYPE   Baloo 2 headings + Nunito text (the brand's own fonts)
+   LAYOUT title + verdict left, roadmap bed right; stacks on phone as title, roadmap, nav */
+:root{color-scheme:light dark;
+--bg:light-dark(#F5EFE0,#14201a);--paper:light-dark(#ffffff,#1c2b23);--ink:light-dark(#16241b,#eef3ec);--soft:light-dark(#4d5a51,#b9c7bd);
+--green:light-dark(#2F5D3A,#8fc79b);--deep:#2F5D3A;--mustard:#D9A441;--mint:light-dark(#e6f1df,#24382b);--sun:light-dark(#fff3c9,#3b3420);
+--rose:light-dark(#fbe7e1,#3a2622);--line:light-dark(#dcd3bd,#33473a);--red:light-dark(#a63224,#f0a092)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Nunito",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Baloo 2",system-ui,sans-serif;color:var(--green);line-height:1.1;margin:0 0 .45em;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(26px,3.2vw,36px);font-weight:800;margin-top:.2em}
+h3{font-size:21px;font-weight:700}
+h4{font-size:17px;font-weight:700;margin-bottom:.3em}
+p{margin:0 0 1em;max-width:72ch}
+a{color:var(--green)}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.paper{background:var(--paper)}
+.mint{background:var(--mint)}
+/* first screen */
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.lead{font-size:18px;color:var(--soft)}
+.verdict{background:var(--paper);border-radius:18px;padding:18px 22px;border:1px solid var(--line)}
+.verdict p{margin:0 0 .5em}.verdict p:last-child{margin:0}
+.meta{font-size:14px;color:var(--soft);margin-top:14px}
+/* roadmap bed */
+.bed{background:var(--paper);border-radius:22px;padding:22px;border:1px solid var(--line)}
+.bed h3{margin-bottom:12px}
+.ph{display:grid;grid-template-columns:86px minmax(0,1fr);gap:14px;align-items:stretch;margin-bottom:12px}
+.ph:last-child{margin-bottom:0}
+.plant{border-radius:14px;display:grid;place-items:end center;padding-bottom:6px}
+.plant svg{width:70px;height:auto}
+.ph1 .plant{background:var(--mint)}.ph2 .plant{background:var(--sun)}.ph3 .plant{background:var(--rose)}
+.phx{border-radius:14px;padding:12px 16px;border:1px solid var(--line)}
+.phx b{font-family:"Baloo 2";font-size:18px;color:var(--green)}
+.phx span{display:block;font-size:14px;color:var(--soft)}
+.phx ul{margin:6px 0 0;padding-left:18px;font-size:14.5px}
+/* nav */
+.nav{position:sticky;top:0;z-index:5;background:var(--deep);padding:0 max(5vw,16px)}
+.scroll{display:flex;gap:4px;overflow-x:auto;max-width:1240px;margin:0 auto;padding:8px 0}
+.scroll a{flex:none;color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:8px 12px;border-radius:30px}
+.scroll a:hover,.scroll a:focus-visible{background:rgba(255,255,255,.16);outline:none}
+/* generic */
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.mint .card{background:var(--paper)}
+.card ul,.card ol{margin:0;padding-left:20px}
+.card li{margin-bottom:4px}
+.tag{display:inline-block;font-size:13px;font-weight:800;border-radius:30px;padding:2px 10px;margin:0 4px 6px 0}
+.ok{background:var(--mint);color:var(--green)}.no{background:var(--rose);color:var(--red)}.mid{background:var(--sun);color:light-dark(#6a4a00,#f3d48a)}
+.note{font-size:14px;color:var(--soft)}
+.split{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px;align-items:start}
+/* tables */
+.scroll-t{overflow-x:auto;border-radius:14px;border:1px solid var(--line);background:var(--paper)}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-family:"Baloo 2";font-size:15px;color:var(--green);background:var(--mint)}
+tr:last-child td{border-bottom:0}
+td.n,th.n{text-align:right;white-space:nowrap}
+.nw{white-space:nowrap}
+/* wireframes */
+.wf{background:var(--paper);border:2px solid var(--line);border-radius:18px;padding:12px;display:grid;gap:8px}
+.b{border:2px dashed var(--line);border-radius:10px;padding:10px 12px;font-size:14px;background:var(--bg)}
+.b strong{font-family:"Baloo 2";color:var(--green);font-size:15px;display:block}
+.b.g{background:var(--deep);border-color:var(--deep);color:#fff}.b.g strong{color:#fff}
+.b.y{background:var(--sun)}
+.row{display:grid;gap:8px}
+.r2{grid-template-columns:repeat(2,minmax(0,1fr))}.r3{grid-template-columns:repeat(3,minmax(0,1fr))}.r4{grid-template-columns:repeat(4,minmax(0,1fr))}.r6{grid-template-columns:repeat(6,minmax(0,1fr))}
+.chip{font-size:12.5px;font-weight:700;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:2px 8px;display:inline-block;margin:3px 3px 0 0}
+.phone{max-width:300px;margin:0 auto;border:8px solid var(--deep);border-radius:30px;padding:10px 8px;background:var(--paper);display:grid;gap:6px}
+.phone .b{font-size:12.5px;padding:7px 9px}
+.sticky{position:relative}
+.sticky::after{content:"sticky";position:absolute;right:8px;top:6px;font-size:11px;font-weight:800;color:var(--soft)}
+.tree{font-size:15px}
+.tree ul{list-style:none;margin:0;padding-left:20px;border-left:2px solid var(--line)}
+.tree>ul{border:0;padding:0}
+.tree li{margin:4px 0;position:relative}
+.tree li li::before{content:"";position:absolute;left:-20px;top:12px;width:14px;border-top:2px solid var(--line)}
+.tree code{font-size:13px;color:var(--soft);overflow-wrap:anywhere}
+.tree b{color:var(--green)}
+.check{list-style:none;padding:0;margin:0;columns:2;column-gap:28px}
+.check li{break-inside:avoid;padding-left:30px;position:relative;margin-bottom:8px}
+.check li::before{content:"";position:absolute;left:0;top:3px;width:18px;height:18px;border:2px solid var(--green);border-radius:5px}
+.swatch{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-radius:14px;overflow:hidden;height:74px;border:1px solid var(--line)}
+.swatch div{display:flex;align-items:flex-end;padding:6px 8px;font-size:12.5px;font-weight:800}
+footer{background:var(--deep);color:#e6efe8}
+footer p{max-width:none}
+@media(max-width:900px){.top,.split{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}.r6{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.grid2,.grid3,.r3,.r4{grid-template-columns:minmax(0,1fr)}.r6{grid-template-columns:repeat(2,minmax(0,1fr))}.check{columns:1}.ph{grid-template-columns:64px minmax(0,1fr)}.plant svg{width:52px}
+table{font-size:13px}th,td{padding:7px 6px}.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;border:0;padding:3px 10px}.stack td::before{content:attr(data-l);font-weight:800;color:var(--green)}}
+@media(prefers-reduced-motion:no-preference){.plant svg .leaf{transform-origin:50% 100%;animation:sway 4s ease-in-out infinite}}
+@keyframes sway{50%{transform:rotate(4deg)}}
+</style>
+</head>
+<body>
+
+<header class="band">
+ <div class="in top">
+  <div>
+   <h1>Gyaan Garden website blueprint</h1>
+   <p class="lead">Research on 8 reference stores, then the plan for gyaangarden.com: an age-first, preview-led store for printable PDFs, built in Laravel and grown in three phases.</p>
+   <div class="verdict">
+    <p><b>Recommendation.</b> Build our own single-brand store. Lead with age (2 to 8), show real inside pages on every product, sell in ₹ with UPI first, and keep checkout to one short form.</p>
+    <p><b>Where we can win.</b> None of the five sites we could read shows real customer reviews, and only one sells to ages 2 to 3 with page previews. Original Garden Friends art, A4 + US Letter, and verified reviews are our edge.</p>
+   </div>
+   <p class="meta">Research done 6 December 2026. Etsy and TeachersPayTeachers blocked automated access, Twinkl returned no readable content, and Education.com was read only in part. No screenshots were taken. Findings come from page text only.</p>
+  </div>
+  <div class="bed" aria-label="Three-phase roadmap">
+   <h3>How the store grows</h3>
+   <div class="ph ph1"><div class="plant"><svg viewBox="0 0 70 60" aria-hidden="true"><ellipse cx="35" cy="56" rx="26" ry="4" fill="#2F5D3A" opacity=".18"/><path d="M35 56V36" stroke="#2F5D3A" stroke-width="4" stroke-linecap="round"/><g class="leaf"><path d="M35 40c-10 0-16-6-17-14 9 0 16 5 17 14z" fill="#78B82A"/><path d="M35 38c9-1 15-7 15-15-9 1-15 6-15 15z" fill="#5e9a20"/></g><circle cx="35" cy="50" r="8" fill="#D9A441"/></svg></div>
+    <div class="phx"><b>Phase 1 · Sprout (MVP)</b><span>Weeks 1 to 6 · sell from day one</span><ul><li>Home, Shop by age and skill, product page with "Look inside"</li><li>Admin to add products and ebooks · free sample page · policies</li><li>Buy button goes to Instamojo checkout</li></ul></div></div>
+   <div class="ph ph2"><div class="plant"><svg viewBox="0 0 70 60" aria-hidden="true"><ellipse cx="35" cy="56" rx="26" ry="4" fill="#2F5D3A" opacity=".18"/><path d="M35 56V20" stroke="#2F5D3A" stroke-width="4" stroke-linecap="round"/><g class="leaf"><path d="M35 44c-12 0-19-7-20-16 11 0 19 6 20 16z" fill="#78B82A"/><path d="M35 34c11-1 18-8 18-17-11 1-18 7-18 17z" fill="#5e9a20"/><path d="M35 26c-8 0-13-5-14-11 8 0 13 4 14 11z" fill="#78B82A"/></g></svg></div>
+    <div class="phx"><b>Phase 2 · Grow</b><span>Months 2 to 4 · own checkout</span><ul><li>Razorpay or Instamojo API · guest checkout · My downloads</li><li>Coupons, bundles, GST invoice, email + WhatsApp delivery</li></ul></div></div>
+   <div class="ph ph3"><div class="plant"><svg viewBox="0 0 70 60" aria-hidden="true"><ellipse cx="35" cy="56" rx="26" ry="4" fill="#2F5D3A" opacity=".18"/><path d="M35 56V22" stroke="#2F5D3A" stroke-width="4" stroke-linecap="round"/><g class="leaf"><path d="M35 46c-11 0-17-6-18-14 10 0 17 5 18 14z" fill="#78B82A"/><path d="M35 40c10-1 16-7 16-15-10 1-16 6-16 15z" fill="#5e9a20"/></g><g><circle cx="35" cy="14" r="5" fill="#D9A441"/><circle cx="27" cy="16" r="6" fill="#FFC928"/><circle cx="43" cy="16" r="6" fill="#FFC928"/><circle cx="35" cy="7" r="6" fill="#FFC928"/><circle cx="35" cy="23" r="6" fill="#FFC928"/><circle cx="35" cy="15" r="5" fill="#D9A441"/></g></svg></div>
+    <div class="phx"><b>Phase 3 · Bloom</b><span>Month 5 onwards · scale</span><ul><li>Verified reviews · Hindi pages · blog · book finder</li><li>Android app on the same Laravel API · international pricing</li></ul></div></div>
+  </div>
+ </div>
+</header>
+
+<nav class="nav" aria-label="Sections"><div class="scroll">
+ <a href="#research">1 Research</a><a href="#compare">2 Comparison</a><a href="#uiux">3 UI/UX</a><a href="#sitemap">4 Sitemap</a><a href="#categories">5 Categories</a><a href="#home">6 Homepage</a><a href="#product">7 Product page</a><a href="#features">8 Features</a><a href="#pricing">9 Pricing</a><a href="#seo">10 SEO</a><a href="#brand">11 Brand</a><a href="#tech">12 Tech</a><a href="#roadmap">13 Roadmap</a><a href="#checklist">14 Launch checklist</a>
+</div></nav>
+
+<main>
+<section class="band paper" id="research"><div class="in">
+ <h2>1. What we could actually read</h2>
+ <p>Each site was fetched as text. Where a site refused, nothing about it below is assumed.</p>
+ <div class="scroll-t"><table class="stack">
+  <thead><tr><th>Site</th><th>Access</th><th>Pages read</th><th>What it is</th></tr></thead>
+  <tbody>
+   <tr><td data-l="Site">FirstWorkbook</td><td data-l="Access"><span class="tag ok">Read</span></td><td data-l="Pages read">Home, Pre Nursery listing, one product</td><td data-l="What it is">Indian brand, printed books + PDF e-books + combos, ages 2–10, Pre Nursery to Class 3</td></tr>
+   <tr><td data-l="Site">UiStash</td><td data-l="Access"><span class="tag ok">Read</span></td><td data-l="Pages read">Home, Shop, one product</td><td data-l="What it is">Indian single brand, printable PDF activity books, 16 books, filters for ages 2–3 / 4–5 / 6–8</td></tr>
+   <tr><td data-l="Site">PDFCart (kids)</td><td data-l="Access"><span class="tag ok">Read</span></td><td data-l="Pages read">Kids listing, home, one product, refund page</td><td data-l="What it is">Indian PDF marketplace, 1,394 kids PDFs from 806 sellers, kids is one of 20 categories</td></tr>
+   <tr><td data-l="Site">Squiggle Brains</td><td data-l="Access"><span class="tag ok">Read</span></td><td data-l="Pages read">Home, one category, one product</td><td data-l="What it is">Indian single brand, PDF printables for ages 7–12, ₹ and $ prices, strong blog</td></tr>
+   <tr><td data-l="Site">Education.com</td><td data-l="Access"><span class="tag mid">Partly</span></td><td data-l="Pages read">Home only (listing page 403)</td><td data-l="What it is">US freemium library, "40,000+" resources, membership upsell</td></tr>
+   <tr><td data-l="Site">Etsy</td><td data-l="Access"><span class="tag no">Blocked</span></td><td data-l="Pages read">None (HTTP 403)</td><td data-l="What it is">Not analysed</td></tr>
+   <tr><td data-l="Site">TeachersPayTeachers</td><td data-l="Access"><span class="tag no">Blocked</span></td><td data-l="Pages read">None (HTTP 403)</td><td data-l="What it is">Not analysed</td></tr>
+   <tr><td data-l="Site">Twinkl India</td><td data-l="Access"><span class="tag no">Empty</span></td><td data-l="Pages read">Home returned no readable text (JavaScript page)</td><td data-l="What it is">Not analysed</td></tr>
+  </tbody></table></div>
+ <p class="note" style="margin-top:10px">To cover the three missing sites, send screenshots of their home, listing and product pages and they can be added.</p>
+</div></section>
+
+<section class="band" id="compare"><div class="in">
+ <h2>2. Competitor comparison: no one owns ages 2–3 with proof</h2>
+ <p>Research findings only. Prices are as seen on the pages read.</p>
+ <div class="scroll-t"><table class="stack">
+  <thead><tr><th>Point</th><th>FirstWorkbook</th><th>UiStash</th><th>PDFCart</th><th>Squiggle Brains</th></tr></thead>
+  <tbody>
+   <tr><td data-l="Point"><b>Model</b></td><td data-l="FirstWorkbook">Own brand, print + PDF</td><td data-l="UiStash">Own brand, PDF only</td><td data-l="PDFCart">Marketplace, 8% seller fee</td><td data-l="Squiggle">Own brand, PDF only</td></tr>
+   <tr><td data-l="Point"><b>Ages</b></td><td data-l="FirstWorkbook">2–10 by class</td><td data-l="UiStash">2–8 (says 2–12)</td><td data-l="PDFCart">2–8, no age filter</td><td data-l="Squiggle">7–12</td></tr>
+   <tr><td data-l="Point"><b>Browse</b></td><td data-l="FirstWorkbook">Class, age, 11 subjects, format, price; counts on filters</td><td data-l="UiStash">Age + 5 categories, 3 sorts</td><td data-l="PDFCart">Search, topic chips, 4 sorts, 59 pages</td><td data-l="Squiggle">5 subject tiles, age links, no filters</td></tr>
+   <tr><td data-l="Point"><b>Card</b></td><td data-l="FirstWorkbook">3 format prices, % off, Add</td><td data-l="UiStash">Cover, % off, age tag, price + MRP</td><td data-l="PDFCart">Cover, seller, access, price</td><td data-l="Squiggle">Age · pages · A4 + Letter, ₹ and $</td></tr>
+   <tr><td data-l="Point"><b>Product page</b></td><td data-l="FirstWorkbook">Look inside 4 pages, format picker, bundle upsell, tabs</td><td data-l="UiStash">6-image gallery, Look inside, What's inside with counts, Details table</td><td data-l="PDFCart">5 images, Details table, inline buy form</td><td data-l="Squiggle">Free sample PDF, Key facts, skills, FAQ, guides</td></tr>
+   <tr><td data-l="Point"><b>Reviews</b></td><td data-l="FirstWorkbook">Tab, none shown</td><td data-l="UiStash">None</td><td data-l="PDFCart">None</td><td data-l="Squiggle">None</td></tr>
+   <tr><td data-l="Point"><b>Checkout</b></td><td data-l="FirstWorkbook">Cart drawer, coupon, Cashfree</td><td data-l="UiStash">No account needed, auto account</td><td data-l="PDFCart">Email + phone, Razorpay</td><td data-l="Squiggle">Basket + Buy now</td></tr>
+   <tr><td data-l="Point"><b>Delivery</b></td><td data-l="FirstWorkbook">PDF in My Account → Downloads</td><td data-l="UiStash">Email + WhatsApp link, re-download</td><td data-l="PDFCart">Email link, My purchases, links expire</td><td data-l="Squiggle">Order page + email, My downloads</td></tr>
+   <tr><td data-l="Point"><b>Content/SEO</b></td><td data-l="FirstWorkbook">1,600+ free worksheets, parent guides</td><td data-l="UiStash">FAQ only</td><td data-l="PDFCart">Category FAQ, topic chips</td><td data-l="Squiggle">Blog, topic and age landing pages</td></tr>
+  </tbody></table></div>
+
+ <div class="grid2" style="margin-top:22px">
+  <div class="card"><h3>FirstWorkbook</h3><span class="tag ok">Strong</span> format picker with % off · free "Look inside" · filters with counts · bundle upsell with total · clear delivery and refund copy<br><span class="tag no">Weak</span> crowded menus and popups · reviews tab empty · numbers disagree between pages</div>
+  <div class="card"><h3>UiStash</h3><span class="tag ok">Strong</span> age-first shop · "What's inside" with counts · Details table with print settings · no-account checkout · WhatsApp delivery<br><span class="tag no">Weak</span> adult items off-brand · "Out of stock" shown on a PDF · no reviews</div>
+  <div class="card"><h3>PDFCart</h3><span class="tag ok">Strong</span> shortest buy form · trust row (Instant access, Secure payment, pages) · Instagram auto-DM for sellers<br><span class="tag no">Weak</span> kids buried among exam notes · no age filter · ₹10–₹50 price race · unclear access periods</div>
+  <div class="card"><h3>Squiggle Brains</h3><span class="tag ok">Strong</span> free sample on every product · Key facts table · ₹ and $ prices · blog and age landing pages<br><span class="tag no">Weak</span> no filters or search · no reviews · ages 7–12 only, so not a direct rival</div>
+ </div>
+ <p class="note" style="margin-top:14px">Education.com (home page only): a clear four-card hub (Worksheets, Games, Activities, Lesson Plans), big reach numbers and a membership upsell. Its prices and product pages could not be read.</p>
+</div></section>
+
+<section class="band paper" id="uiux"><div class="in">
+ <h2>3. UI/UX approach: the shop is a garden path, not a catalogue</h2>
+ <div class="split">
+  <div>
+   <p>The pattern that works across the sites we read: a parent first picks the child's age, then a skill, then wants to see the real pages before paying. Our design follows that path and makes each step feel like Gyaan Garden.</p>
+   <h4>User journey (mobile first)</h4>
+   <ol>
+    <li>Lands from Instagram or Google on a phone</li>
+    <li>Taps an age bed ("Age 2") on the home page</li>
+    <li>Filters by skill, sees cards with age, pages and price</li>
+    <li>Opens a product, swipes "Look inside", downloads a free sample</li>
+    <li>Taps the sticky "Buy now · ₹99" bar, pays by UPI</li>
+    <li>Gets the PDF on screen, by email and on WhatsApp</li>
+   </ol>
+  </div>
+  <div class="scroll-t"><table class="stack">
+   <thead><tr><th>Area</th><th>Our approach</th></tr></thead>
+   <tbody>
+    <tr><td data-l="Area">Homepage</td><td data-l="Approach">Illustrated garden hero, then age beds, skill tiles, best sellers, sample strip. Fewer, bigger sections than FirstWorkbook.</td></tr>
+    <tr><td data-l="Area">Typography</td><td data-l="Approach">Baloo 2 headings, Nunito text, Andika only inside worksheet previews. 17px body on mobile.</td></tr>
+    <tr><td data-l="Area">Colour</td><td data-l="Approach">Cream ground, Deep Green text and buttons, Mustard and Sun Yellow only as shapes and badges.</td></tr>
+    <tr><td data-l="Area">Buttons</td><td data-l="Approach">One primary action per screen (yellow pill, black text). Green pill for secondary. 48px tall.</td></tr>
+    <tr><td data-l="Area">Product cards</td><td data-l="Approach">Square cover, age tag, "53 pages · A4 + Letter", price with MRP, whole card tappable.</td></tr>
+    <tr><td data-l="Area">Filters</td><td data-l="Approach">Age chips on top, skill and price in a bottom sheet on mobile, live counts next to each option.</td></tr>
+    <tr><td data-l="Area">Search</td><td data-l="Approach">Header search with suggestions for skills ("tracing", "colouring") and ages, Hindi spellings too.</td></tr>
+    <tr><td data-l="Area">Previews</td><td data-l="Approach">Swipe gallery with "PREVIEW" mark, tap to zoom, free sample PDF button.</td></tr>
+    <tr><td data-l="Area">Accessibility</td><td data-l="Approach">WCAG AA contrast (no Mustard text), focus outlines, alt text on every preview, 44px targets.</td></tr>
+   </tbody></table></div>
+ </div>
+</div></section>
+
+<section class="band" id="sitemap"><div class="in">
+ <h2>4. Sitemap and URLs: short, lowercase, age and skill in the path</h2>
+ <div class="split">
+  <div class="card tree"><ul>
+   <li><b>Home</b> <code>/</code></li>
+   <li><b>Shop all</b> <code>/shop</code><ul>
+    <li>By age <code>/age/2-years</code> … <code>/age/8-years</code></li>
+    <li>By skill <code>/learn/pre-writing</code>, <code>/learn/alphabet</code> …</li>
+    <li>Age + skill <code>/age/2-years/pre-writing</code></li>
+    <li>Bundles <code>/bundles</code></li>
+    <li>Ebooks <code>/ebooks</code> (later)</li>
+    <li>Seasonal <code>/seasonal/christmas</code></li></ul></li>
+   <li><b>Product</b> <code>/p/pre-writing-lines-age-2</code></li>
+   <li><b>Free samples</b> <code>/free-samples</code></li>
+   <li><b>Blog</b> <code>/blog/how-to-teach-pencil-grip</code></li>
+   <li><b>About</b> <code>/about</code> · <b>FAQ</b> <code>/faq</code> · <b>Contact</b> <code>/contact</code></li>
+   <li><b>Account</b> <code>/account</code> · <code>/account/downloads</code> · <code>/account/orders</code></li>
+   <li><b>Cart / checkout</b> <code>/cart</code> · <code>/checkout</code> (Phase 2)</li>
+   <li><b>Policies</b> <code>/terms</code> · <code>/refund</code> · <code>/privacy</code> · <code>/delivery</code></li>
+   <li><b>API</b> <code>/api/v1/products</code>, <code>/api/v1/categories</code> (Android app)</li>
+  </ul></div>
+  <div>
+   <h4>Rules</h4>
+   <ul>
+    <li><code>/terms</code> must exist at launch, because every PDF already links to it.</li>
+    <li>Product URLs never change once live. Renames get a 301 redirect.</li>
+    <li>One product lives at one URL. Age and skill pages link to it, they don't copy it.</li>
+    <li>Filters use query strings (<code>?price=under-100</code>) that are not indexed.</li>
+    <li>English URLs now. Hindi pages later under <code>/hi/…</code> with hreflang.</li>
+   </ul>
+  </div>
+ </div>
+</div></section>
+
+<section class="band paper" id="categories"><div class="in">
+ <h2>5. Category structure: age first, skill second</h2>
+ <p>Every product gets one age band and one or more skills. Age 2 to 3 is the first bed to fill, because the products already on sale are for age 2.</p>
+ <div class="grid2">
+  <div class="card"><h3>Age (primary)</h3>
+   <div class="scroll-t" style="border:0"><table>
+    <thead><tr><th>Page</th><th>URL</th><th>Matches school</th></tr></thead>
+    <tbody>
+     <tr><td>Age 2</td><td class="nw">/age/2-years</td><td>Playgroup / Pre-Nursery</td></tr>
+     <tr><td>Age 3</td><td class="nw">/age/3-years</td><td>Nursery</td></tr>
+     <tr><td>Age 4</td><td class="nw">/age/4-years</td><td>LKG / KG 1</td></tr>
+     <tr><td>Age 5</td><td class="nw">/age/5-years</td><td>UKG / KG 2</td></tr>
+     <tr><td>Age 6</td><td class="nw">/age/6-years</td><td>Class 1</td></tr>
+     <tr><td>Age 7</td><td class="nw">/age/7-years</td><td>Class 2</td></tr>
+     <tr><td>Age 8</td><td class="nw">/age/8-years</td><td>Class 3</td></tr>
+    </tbody></table></div>
+   <p class="note" style="margin-top:8px">Showing the school class beside each age helps Indian parents, as FirstWorkbook's class menu suggests.</p>
+  </div>
+  <div class="card"><h3>Skill (secondary)</h3>
+   <div class="scroll-t" style="border:0"><table>
+    <thead><tr><th>Skill</th><th>URL</th></tr></thead>
+    <tbody>
+     <tr><td>Pre-Writing Skills</td><td class="nw">/learn/pre-writing</td></tr>
+     <tr><td>Tracing Worksheets</td><td class="nw">/learn/tracing</td></tr>
+     <tr><td>Alphabet Learning</td><td class="nw">/learn/alphabet</td></tr>
+     <tr><td>Number Learning</td><td class="nw">/learn/numbers</td></tr>
+     <tr><td>Colouring Books</td><td class="nw">/learn/colouring</td></tr>
+     <tr><td>Drawing Activities</td><td class="nw">/learn/drawing</td></tr>
+     <tr><td>Shapes and Patterns</td><td class="nw">/learn/shapes-patterns</td></tr>
+     <tr><td>Fine Motor Skills</td><td class="nw">/learn/fine-motor</td></tr>
+     <tr><td>Matching Activities</td><td class="nw">/learn/matching</td></tr>
+     <tr><td>Brain Development</td><td class="nw">/learn/brain-games</td></tr>
+     <tr><td>Preschool Bundles</td><td class="nw">/bundles</td></tr>
+    </tbody></table></div>
+  </div>
+ </div>
+ <p class="note" style="margin-top:12px">Database: products ↔ ages (many-to-many), products ↔ skills (many-to-many), product type (worksheet pack, activity book, ebook, bundle), plus language (English, Hindi). The same tables feed the website and the API.</p>
+</div></section>
+
+<section class="band" id="home"><div class="in">
+ <h2>6. Homepage wireframe: age beds above the fold</h2>
+ <div class="split">
+  <div class="wf" aria-label="Desktop homepage wireframe">
+   <div class="b g"><strong>1 Announcement bar</strong>Instant PDF download · A4 + US Letter · UPI accepted</div>
+   <div class="b sticky"><strong>2 Header</strong>Logo · Shop by age ▾ · Skills ▾ · Bundles · Free samples · Blog · Search · Account · Cart</div>
+   <div class="row r2"><div class="b y"><strong>3 Hero</strong>"Where knowledge grows" · one line for parents · Shop by age (primary) · Free sample (secondary)</div><div class="b"><strong>Hero picture</strong>Garden scene with Ankur and a real workbook spread</div></div>
+   <div class="b"><strong>4 Shop by age</strong><span class="chip">Age 2</span><span class="chip">Age 3</span><span class="chip">Age 4</span><span class="chip">Age 5</span><span class="chip">Age 6</span><span class="chip">Age 7</span><span class="chip">Age 8</span></div>
+   <div class="row r6"><div class="b"><strong>5 Skills</strong>Pre-writing</div><div class="b">Alphabet</div><div class="b">Numbers</div><div class="b">Colouring</div><div class="b">Fine motor</div><div class="b">Brain games</div></div>
+   <div class="row r4"><div class="b"><strong>6 Best sellers</strong>card</div><div class="b">card</div><div class="b">card</div><div class="b">card</div></div>
+   <div class="row r4"><div class="b"><strong>7 New arrivals</strong>card</div><div class="b">card</div><div class="b">card</div><div class="b">card</div></div>
+   <div class="b y"><strong>8 Featured bundle</strong>"Age 2 Starter Set" · covers fanned · price vs separate total</div>
+   <div class="row r4"><div class="b"><strong>9 Why Gyaan Garden</strong>Original art</div><div class="b">Page-by-page checked</div><div class="b">A4 + Letter</div><div class="b">Made in India</div></div>
+   <div class="row r3"><div class="b"><strong>10 How it works</strong>Choose</div><div class="b">Pay by UPI</div><div class="b">Download + print</div></div>
+   <div class="b"><strong>11 Look inside strip</strong>Swipe real pages from best sellers · "Get free sample"</div>
+   <div class="b"><strong>12 Parents say</strong>Only real, verified reviews. Hidden until the first ones arrive.</div>
+   <div class="row r3"><div class="b"><strong>13 From the blog</strong>post</div><div class="b">post</div><div class="b">post</div></div>
+   <div class="b g"><strong>14 Newsletter</strong>"Get a free printable every month" · email · consent line</div>
+   <div class="b g"><strong>15 Footer</strong>Shop · Help · Policies · Contact · Instagram · Pinterest · WhatsApp</div>
+  </div>
+  <div class="scroll-t"><table class="stack">
+   <thead><tr><th>Section</th><th>Purpose and CTA</th><th>On a phone</th></tr></thead>
+   <tbody>
+    <tr><td data-l="Section">1 Announcement</td><td data-l="Purpose">Answer "will something be shipped?" at once. No CTA, or a link to a launch offer.</td><td data-l="Phone">One line, scrolls away</td></tr>
+    <tr><td data-l="Section">2 Header</td><td data-l="Purpose">Age and skill menus, search, cart.</td><td data-l="Phone">Logo, search icon, cart, ☰ menu; sticky</td></tr>
+    <tr><td data-l="Section">3 Hero</td><td data-l="Purpose">Brand promise plus real product. CTA "Shop by age".</td><td data-l="Phone">Title, picture, two stacked buttons</td></tr>
+    <tr><td data-l="Section">4 Shop by age</td><td data-l="Purpose">Fastest route to the right pack. Each chip opens its age page.</td><td data-l="Phone">Horizontal swipe of round age chips</td></tr>
+    <tr><td data-l="Section">5 Skills</td><td data-l="Purpose">Second route for parents who know the need. Illustrated tiles.</td><td data-l="Phone">2-column grid</td></tr>
+    <tr><td data-l="Section">6–7 Best sellers, New</td><td data-l="Purpose">Social proof by sales order and freshness. "View all".</td><td data-l="Phone">Swipe row of cards</td></tr>
+    <tr><td data-l="Section">8 Bundle</td><td data-l="Purpose">Raise order value. "See what's inside the set".</td><td data-l="Phone">Full-width card</td></tr>
+    <tr><td data-l="Section">9 Why us</td><td data-l="Purpose">Four true facts, illustrated. No made-up numbers.</td><td data-l="Phone">2 × 2</td></tr>
+    <tr><td data-l="Section">10 How it works</td><td data-l="Purpose">Remove fear of digital purchase.</td><td data-l="Phone">Vertical steps</td></tr>
+    <tr><td data-l="Section">11 Look inside</td><td data-l="Purpose">The strongest sales device seen in research. "Get free sample".</td><td data-l="Phone">Swipe gallery</td></tr>
+    <tr><td data-l="Section">12 Reviews</td><td data-l="Purpose">Trust, once real reviews exist.</td><td data-l="Phone">Swipe quotes</td></tr>
+    <tr><td data-l="Section">13 Blog</td><td data-l="Purpose">SEO and parent trust. "Read guide".</td><td data-l="Phone">Stacked</td></tr>
+    <tr><td data-l="Section">14 Newsletter</td><td data-l="Purpose">Build an owned list with a monthly freebie.</td><td data-l="Phone">Email field + button</td></tr>
+    <tr><td data-l="Section">15 Footer</td><td data-l="Purpose">Policies, contact, grievance owner, social.</td><td data-l="Phone">Accordions</td></tr>
+   </tbody></table></div>
+ </div>
+</div></section>
+
+<section class="band paper" id="product"><div class="in">
+ <h2>7. Product page: Pre-Writing Lines, Age 2</h2>
+ <p>Facts below come from the live listing: 53 pages (cover, contents, 50 chapters, thank-you page), A4 + US Letter, ₹99 with MRP ₹299. There are no reviews yet, so the reviews block starts empty.</p>
+ <div class="split">
+  <div class="wf" aria-label="Product page wireframe">
+   <div class="b"><strong>Breadcrumb</strong>Home › Age 2 › Pre-Writing › Pre-Writing Lines</div>
+   <div class="row r2">
+    <div class="b y"><strong>Gallery</strong>Cover · What's inside · 4 inside pages with PREVIEW mark · certificate · Swipe, tap to zoom · <u>Download free sample</u></div>
+    <div class="b"><strong>Buy box</strong><span class="chip">Age 2</span><span class="chip">53 pages</span><span class="chip">A4 + Letter</span><br>Pre-Writing Lines Tracing Workbook<br>★ reviews line (once real)<br><b>₹99</b> <s>₹299</s> · You save ₹200<br>[Buy now · instant download]<br>[Add to cart] (Phase 2)<br>✓ Instant PDF · ✓ UPI, cards · ✓ Print again and again</div>
+   </div>
+   <div class="row r3"><div class="b"><strong>What's inside</strong>50 chapters · lines, curves, zigzags, loops, spirals · review page · certificate</div><div class="b"><strong>Learning goals</strong>Pencil control · hand-eye coordination · left-to-right flow · easy to harder</div><div class="b"><strong>Key facts</strong>Age 2–3 · 53 pages · PDF · A4 + Letter · 3-line/4-line where used · licence</div></div>
+   <div class="row r2"><div class="b"><strong>How to print</strong>Actual size / 100% · single-sided · colour or greyscale · laminate to reuse</div><div class="b"><strong>For grown-ups</strong>5–10 minutes a day · stop while it's fun · crayons first</div></div>
+   <div class="b"><strong>Reviews</strong>Verified buyers only · "Be the first to review" until then</div>
+   <div class="b"><strong>FAQ</strong>Will anything be shipped? · Which paper size? · Can I use it in class? · Refunds?</div>
+   <div class="b"><strong>Goes well with</strong>Christmas Activity Pack · next level for Age 3 · bundle offer</div>
+  </div>
+  <div>
+   <div class="phone" aria-label="Phone layout">
+    <div class="b">Header (sticky)</div>
+    <div class="b y">Gallery, swipe · 1/7</div>
+    <div class="b">Chips · title · price · You save</div>
+    <div class="b">Trust row</div>
+    <div class="b">What's inside (open)</div>
+    <div class="b">Key facts · Print · FAQ (accordions)</div>
+    <div class="b">Reviews · Goes well with</div>
+    <div class="b g">Sticky bar: ₹99 · Buy now</div>
+   </div>
+   <h4 style="margin-top:18px">Order, top to bottom</h4>
+   <ol>
+    <li>Gallery and buy box side by side (desktop), so price and "Buy now" are above the fold.</li>
+    <li>Proof next: real inside pages and free sample.</li>
+    <li>Then the decision facts: what's inside, goals, key facts, printing.</li>
+    <li>Then reassurance: reviews, FAQ, licence.</li>
+    <li>Last, cross-sell.</li>
+   </ol>
+   <p class="note">Title for the page: "Pre-Writing Lines Tracing Workbook for 2 Year Olds". Keep it shorter than the marketplace-style Instamojo title.</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="band" id="features"><div class="in">
+ <h2>8. E-commerce features: twelve essentials, the rest can wait</h2>
+ <div class="scroll-t"><table class="stack">
+  <thead><tr><th>Feature</th><th>Priority</th><th>Phase</th><th>Note</th></tr></thead>
+  <tbody>
+   <tr><td data-l="Feature">Admin dashboard (products, ebooks, prices, images, PDFs)</td><td data-l="Priority"><span class="tag ok">Essential</span></td><td data-l="Phase">1</td><td data-l="Note">Filament admin panel on Laravel</td></tr>
+   <tr><td data-l="Feature">Secure payment: UPI, cards, net banking</td><td data-l="Priority"><span class="tag ok">Essential</span></td><td data-l="Phase">1 → 2</td><td data-l="Note">Instamojo link first, then gateway API</td></tr>
+   <tr><td data-l="Feature">Automatic PDF delivery</td><td data-l="Priority"><span class="tag ok">Essential</span></td><td data-l="Phase">1 → 2</td><td data-l="Note">Instamojo does it now; own signed, expiring links later</td></tr>
+   <tr><td data-l="Feature">Guest checkout</td><td data-l="Priority"><span class="tag ok">Essential</span></td><td data-l="Phase">2</td><td data-l="Note">Email + phone only; account made in the background</td></tr>
+   <tr><td data-l="Feature">Download dashboard + order history</td><td data-l="Priority"><span class="tag ok">Essential</span></td><td data-l="Phase">2</td><td data-l="Note">Login by email link or OTP, no password needed</td></tr>
+   <tr><td data-l="Feature">Shopping cart</td><td data-l="Priority"><span class="tag ok">Essential</span></td><td data-l="Phase">2</td><td data-l="Note">Needed once there are 5+ products</td></tr>
+   <tr><td data-l="Feature">Coupons and discount rules</td><td data-l="Priority"><span class="tag ok">Essential</span></td><td data-l="Phase">2</td><td data-l="Note">First-purchase and festival codes</td></tr>
+   <tr><td data-l="Feature">Bundles</td><td data-l="Priority"><span class="tag ok">Essential</span></td><td data-l="Phase">2</td><td data-l="Note">One price, several products, savings shown</td></tr>
+   <tr><td data-l="Feature">GST invoice</td><td data-l="Priority"><span class="tag ok">Essential</span></td><td data-l="Phase">2</td><td data-l="Note">Only once GST registered (Etsy kit notes GSTIN need)</td></tr>
+   <tr><td data-l="Feature">Customer support</td><td data-l="Priority"><span class="tag ok">Essential</span></td><td data-l="Phase">1</td><td data-l="Note">Email, WhatsApp button, contact form, FAQ</td></tr>
+   <tr><td data-l="Feature">Sales analytics</td><td data-l="Priority"><span class="tag ok">Essential</span></td><td data-l="Phase">1</td><td data-l="Note">GA4 + Search Console now; admin sales charts in Phase 2</td></tr>
+   <tr><td data-l="Feature">Reviews and ratings</td><td data-l="Priority"><span class="tag ok">Essential</span></td><td data-l="Phase">2–3</td><td data-l="Note">Verified buyers only; ask by email 7 days after purchase</td></tr>
+   <tr><td data-l="Feature">Registration and login</td><td data-l="Priority"><span class="tag mid">Optional</span></td><td data-l="Phase">2</td><td data-l="Note">Never required to buy</td></tr>
+   <tr><td data-l="Feature">Wishlist</td><td data-l="Priority"><span class="tag mid">Optional</span></td><td data-l="Phase">3</td><td data-l="Note">Low value with a small catalogue</td></tr>
+   <tr><td data-l="Feature">Book finder ("Tell us about your child")</td><td data-l="Priority"><span class="tag mid">Optional</span></td><td data-l="Phase">3</td><td data-l="Note">Useful once there are 20+ products</td></tr>
+   <tr><td data-l="Feature">Membership / subscription</td><td data-l="Priority"><span class="tag mid">Optional</span></td><td data-l="Phase">3+</td><td data-l="Note">Only with a large library, as Education.com does</td></tr>
+   <tr><td data-l="Feature">Multi-currency (₹ / $)</td><td data-l="Priority"><span class="tag mid">Optional</span></td><td data-l="Phase">3</td><td data-l="Note">Squiggle Brains shows both; Etsy/Payhip cover abroad meanwhile</td></tr>
+  </tbody></table></div>
+</div></section>
+
+<section class="band paper" id="pricing"><div class="in">
+ <h2>9. Pricing: stay in the ₹79–₹199 band and sell up with bundles</h2>
+ <div class="grid2">
+  <div><h3>Verified prices (research)</h3>
+   <div class="scroll-t"><table>
+    <thead><tr><th>Site · item</th><th class="n">Price</th><th class="n">MRP shown</th></tr></thead>
+    <tbody>
+     <tr><td>FirstWorkbook · PDF e-book</td><td class="n">₹79</td><td class="n">₹149</td></tr>
+     <tr><td>FirstWorkbook · printed book</td><td class="n">₹329</td><td class="n">₹449</td></tr>
+     <tr><td>FirstWorkbook · 6-book e-book bundle</td><td class="n">₹429</td><td class="n">₹474</td></tr>
+     <tr><td>UiStash · PDF activity book</td><td class="n">₹99</td><td class="n">₹149</td></tr>
+     <tr><td>PDFCart · kids PDFs, page 1</td><td class="n">₹10–₹250</td><td class="n">none</td></tr>
+     <tr><td>PDFCart · "Typical price"</td><td class="n">₹50</td><td class="n">—</td></tr>
+     <tr><td>Squiggle Brains · 68-page book</td><td class="n">₹149 / $4.99</td><td class="n">none</td></tr>
+     <tr><td>Squiggle Brains · 36-activity kit</td><td class="n">₹349 / $9.99</td><td class="n">none</td></tr>
+     <tr><td><b>Gyaan Garden · Pre-Writing Lines</b></td><td class="n">₹99</td><td class="n">₹299</td></tr>
+     <tr><td><b>Gyaan Garden · Christmas Pack</b></td><td class="n">₹79</td><td class="n">none</td></tr>
+    </tbody></table></div>
+  </div>
+  <div><h3>Recommendations (ours)</h3>
+   <div class="scroll-t"><table>
+    <thead><tr><th>Product type</th><th class="n">India</th><th class="n">International</th></tr></thead>
+    <tbody>
+     <tr><td>Single worksheet set (5–10 pages)</td><td class="n">₹29–₹49</td><td class="n">$1.99–$2.99</td></tr>
+     <tr><td>Activity pack (20–30 pages)</td><td class="n">₹79–₹129</td><td class="n">$3.99–$5.99</td></tr>
+     <tr><td>50-page workbook</td><td class="n">₹149–₹199 (launch ₹99)</td><td class="n">$5.99–$7.99</td></tr>
+     <tr><td>Starter bundle (3 packs)</td><td class="n">₹199–₹249</td><td class="n">$9.99</td></tr>
+     <tr><td>Premium age bundle (6+ packs)</td><td class="n">₹399–₹499</td><td class="n">$14.99–$19.99</td></tr>
+    </tbody></table></div>
+   <ul style="margin-top:12px">
+    <li><b>MRP honesty:</b> show a crossed-out price only if the product really sold at it (already the Christmas Pack rule).</li>
+    <li><b>First purchase:</b> 10% code for newsletter sign-up, not a site-wide sale.</li>
+    <li><b>Seasonal:</b> Diwali, Christmas, summer holidays, back to school (April and June).</li>
+    <li><b>Upsell:</b> "Goes well with" on product pages and a bundle nudge in the cart ("Add Age 2 Starter Set and save ₹70").</li>
+    <li><b>Cross-sell:</b> after purchase, email the next level ("Ready for Age 3?").</li>
+    <li>Don't join PDFCart's ₹10–₹50 race. Win on quality, previews and trust.</li>
+   </ul>
+   <p class="note">International prices are recommendations; no verified international competitor prices were read except Squiggle Brains.</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="band" id="seo"><div class="in">
+ <h2>10. SEO: own "printable worksheets for 2 year olds" and every age after</h2>
+ <div class="grid2">
+  <div class="card"><h3>Titles and descriptions</h3>
+   <p><b>Home</b><br>Title: Printable Worksheets for Kids 2–8 | Gyaan Garden<br>Meta: Printable tracing, alphabet, number and colouring worksheets for ages 2–8. Instant PDF download in A4 + US Letter. Pay by UPI.</p>
+   <p><b>Age page</b> pattern<br>Title: Worksheets for 2 Year Olds – Printable PDF | Gyaan Garden<br>H1: Printable worksheets for 2 year olds</p>
+   <p><b>Skill page</b> pattern<br>Title: Pre-Writing Worksheets for Toddlers – Printable PDF | Gyaan Garden</p>
+   <p style="margin:0"><b>Product</b> pattern<br>Title: {Product} for {Age} Year Olds – {Pages} Page PDF | Gyaan Garden</p>
+  </div>
+  <div class="card"><h3>Keyword groups to validate</h3>
+   <p class="note">No search-volume tool was used. Check these in Google Keyword Planner or Search Console before writing.</p>
+   <ul>
+    <li>Age: worksheets for 2 year olds, nursery worksheets, LKG worksheets pdf, UKG worksheets</li>
+    <li>Skill: pre-writing worksheets, tracing worksheets, alphabet tracing pdf, number tracing 1–10</li>
+    <li>Activity: colouring pages for toddlers, fine motor activities for 2 year olds</li>
+    <li>Hindi: hindi varnamala worksheets, swar tracing</li>
+    <li>Season: christmas worksheets for kids, diwali activity sheets</li>
+   </ul>
+  </div>
+  <div class="card"><h3>Blog topics</h3>
+   <ul>
+    <li>When should a 2 year old start holding a crayon?</li>
+    <li>Pre-writing lines: the order children learn them</li>
+    <li>Pencil grip at age 3: what's normal</li>
+    <li>Playgroup to UKG: what each stage practises</li>
+    <li>10 screen-free activities for a rainy day</li>
+    <li>3-line vs 4-line handwriting: which does your school use?</li>
+    <li>How to print worksheets at home without wasting ink</li>
+   </ul>
+  </div>
+  <div class="card"><h3>Linking, images, schema, indexing</h3>
+   <ul>
+    <li><b>Internal links:</b> blog → skill page → product; product → age page; breadcrumbs everywhere.</li>
+    <li><b>Images:</b> WebP, descriptive file names (gg-pre-writing-lines-age-2-cover.webp), alt text describing the page shown, lazy-load below the fold.</li>
+    <li><b>Schema:</b> Organization, WebSite + SearchAction, BreadcrumbList, Product + Offer (₹, InStock), FAQPage, Article. AggregateRating only from real reviews.</li>
+    <li><b>Indexing:</b> XML sitemap, Search Console + Bing Webmaster, canonical tags, noindex on filter and account pages, Core Web Vitals checked on mobile.</li>
+   </ul>
+  </div>
+ </div>
+</div></section>
+
+<section class="band paper" id="brand"><div class="in">
+ <h2>11. Brand on the website: green carries trust, yellow carries joy</h2>
+ <div class="split">
+  <div>
+   <div class="swatch" aria-label="Colour distribution">
+    <div style="background:#F5EFE0;color:#2F5D3A;grid-column:span 2">Cream 55%</div>
+    <div style="background:#2F5D3A;color:#fff">Deep Green 25%</div>
+    <div style="background:#fff;color:#2F5D3A">White 12%</div>
+    <div style="background:#D9A441;color:#000">Mustard 8%</div>
+   </div>
+   <p class="note" style="margin-top:8px">Sun Yellow #FFC928 and Leaf Green #78B82A are allowed on the website only, for badges and illustrations, as the brand README states. PDFs keep the master palette.</p>
+  </div>
+  <div class="scroll-t"><table class="stack">
+   <thead><tr><th>Element</th><th>Rule</th></tr></thead>
+   <tbody>
+    <tr><td data-l="Element">Text</td><td data-l="Rule">Deep Green, black or grey only. Never Mustard or yellow text.</td></tr>
+    <tr><td data-l="Element">Typography</td><td data-l="Rule">Baloo 2 headings, Nunito body, Andika for letters children read, Baloo 2 for Hindi.</td></tr>
+    <tr><td data-l="Element">Buttons</td><td data-l="Rule">Primary: Sun Yellow pill, black text, green under-shadow. Secondary: Deep Green pill, white text.</td></tr>
+    <tr><td data-l="Element">Icons</td><td data-l="Rule">Garden Friends illustrations and the brand icon set (heart, tick, sprout), not emoji.</td></tr>
+    <tr><td data-l="Element">Product covers</td><td data-l="Rule">Cream card, logo top, age chip, big title, fanned real pages, 1:1 for cards.</td></tr>
+    <tr><td data-l="Element">Banners</td><td data-l="Rule">Sky-to-meadow scene, one Garden Friend, one message, one button.</td></tr>
+    <tr><td data-l="Element">Illustrations</td><td data-l="Rule">Only the Garden Friends set, colour or outline. Ankur is the guide on empty states and 404.</td></tr>
+    <tr><td data-l="Element">Consistency</td><td data-l="Rule">One component library (cards, chips, buttons) shared by every page, defined once in Blade components.</td></tr>
+   </tbody></table></div>
+ </div>
+</div></section>
+
+<section class="band" id="tech"><div class="in">
+ <h2>12. Technology: one Laravel app serves the site, admin and app API</h2>
+ <div class="scroll-t"><table class="stack">
+  <thead><tr><th>Layer</th><th>Choice</th><th>Why</th></tr></thead>
+  <tbody>
+   <tr><td data-l="Layer">Framework</td><td data-l="Choice">Laravel 12 (installed locally with XAMPP PHP 8.2)</td><td data-l="Why">Owner's choice; full stack in one codebase</td></tr>
+   <tr><td data-l="Layer">Frontend</td><td data-l="Choice">Blade components + Tailwind CSS + Alpine.js</td><td data-l="Why">Server-rendered pages are fast and good for SEO</td></tr>
+   <tr><td data-l="Layer">Admin</td><td data-l="Choice">Filament</td><td data-l="Why">Ready admin screens for products, orders, coupons</td></tr>
+   <tr><td data-l="Layer">API</td><td data-l="Choice">Laravel API resources + Sanctum tokens, /api/v1</td><td data-l="Why">Android app later uses the same data</td></tr>
+   <tr><td data-l="Layer">Database</td><td data-l="Choice">MySQL (MariaDB locally)</td><td data-l="Why">Same engine on the server</td></tr>
+   <tr><td data-l="Layer">Files</td><td data-l="Choice">Private storage (AWS S3) for PDFs, public storage for images</td><td data-l="Why">Paid PDFs never get a public URL; signed, expiring download links</td></tr>
+   <tr><td data-l="Layer">Payments</td><td data-l="Choice">Phase 1 Instamojo links · Phase 2 Razorpay or Instamojo API with webhooks</td><td data-l="Why">UPI first; webhook confirms payment before download unlocks</td></tr>
+   <tr><td data-l="Layer">Email / WhatsApp</td><td data-l="Choice">AWS SES or Brevo for email; WhatsApp click-to-chat now, API later</td><td data-l="Why">Order and download emails</td></tr>
+   <tr><td data-l="Layer">Hosting</td><td data-l="Choice">AWS Lightsail (2 GB) + S3 + CloudFront; about ₹16,000–19,000 a year</td><td data-l="Why">Estimate given earlier; confirm on AWS pricing</td></tr>
+   <tr><td data-l="Layer">Analytics</td><td data-l="Choice">GA4, Search Console, Meta pixel (with cookie consent)</td><td data-l="Why">Measure Instagram ads to sales</td></tr>
+  </tbody></table></div>
+</div></section>
+
+<section class="band paper" id="roadmap"><div class="in">
+ <h2>13. Development roadmap</h2>
+ <div class="grid3">
+  <div class="card"><h3>Phase 1 · Sprout</h3><p class="note">About 6 weeks</p><ol>
+   <li>Database: products, ages, skills, images, samples</li>
+   <li>Filament admin</li>
+   <li>Home, Shop, Age, Skill, Product pages</li>
+   <li>Free samples page (email to download)</li>
+   <li>Terms, Refund, Privacy, Delivery, About, FAQ, Contact</li>
+   <li>Buy → Instamojo product page</li>
+   <li>SEO basics, sitemap, schema</li>
+   <li>Deploy, connect gyaangarden.com</li></ol></div>
+  <div class="card"><h3>Phase 2 · Grow</h3><p class="note">Months 2 to 4</p><ol>
+   <li>Cart and guest checkout</li>
+   <li>Payment gateway + webhooks</li>
+   <li>My downloads with expiring links</li>
+   <li>Order emails + WhatsApp link</li>
+   <li>Coupons and bundles</li>
+   <li>GST invoices (after GST registration)</li>
+   <li>Sales dashboard</li>
+   <li>Review requests</li></ol></div>
+  <div class="card"><h3>Phase 3 · Bloom</h3><p class="note">Month 5 onwards</p><ol>
+   <li>Reviews on product pages</li>
+   <li>Blog and age guides</li>
+   <li>Hindi pages</li>
+   <li>Book finder</li>
+   <li>₹ / $ pricing</li>
+   <li>Android app on /api/v1</li>
+   <li>Ebooks section with reader</li></ol></div>
+ </div>
+</div></section>
+
+<section class="band" id="checklist"><div class="in">
+ <h2>14. MVP launch checklist</h2>
+ <ul class="check">
+  <li>All product data, images and free samples entered in admin</li>
+  <li>Every Buy button opens the right Instamojo product</li>
+  <li>/terms, /refund, /privacy, /delivery live and matching the legal files</li>
+  <li>Grievance contact and city on the contact page</li>
+  <li>gyaangarden.com and www both open the site over HTTPS</li>
+  <li>Old parking page gone; PDF links to /terms work</li>
+  <li>Mobile check on a real Android phone (360 px)</li>
+  <li>Lighthouse mobile score checked for speed and accessibility</li>
+  <li>Alt text on every image; no Mustard text</li>
+  <li>Titles, meta descriptions, sitemap.xml, robots.txt</li>
+  <li>Search Console verified, sitemap submitted</li>
+  <li>GA4 installed with cookie consent</li>
+  <li>WhatsApp button and email tested</li>
+  <li>Test purchase end to end with ₹1 coupon or real UPI</li>
+  <li>404 page with Ankur and a link home</li>
+  <li>Database and file backups scheduled</li>
+  <li>Instagram bio and Pinterest links point to the new site</li>
+  <li>Owner approves every page before it goes live</li>
+ </ul>
+</div></section>
+</main>
+
+<footer class="band"><div class="in">
+ <p><b>Sources.</b> Pages read on 6 December 2026: firstworkbook.com (home, /books/class/pre-nursery, one product), uistash.com (home, /shop, one product), pdfcart.in (/pdfs/kids, home, one product, /refund), squigglebrains.com (home, one category, one product), education.com (home). Not readable: etsy.com and teacherspayteachers.com (HTTP 403), twinkl.co.in (no text). No competitor design or text is copied; all layouts here are original wireframes for Gyaan Garden.</p>
+</div></footer>
+</body>
+</html>
