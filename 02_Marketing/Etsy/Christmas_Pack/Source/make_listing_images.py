@@ -20,7 +20,7 @@ BUILD = "/tmp/ggx/build"
 for d in (OUT, WEB, BUILD):
     os.makedirs(d, exist_ok=True)
 FONTS = f"{PF}/03_Products/Age_2/Line_Tracing/Source/fonts_static"
-ILL = f"{PF}/03_Products/Illustrations/colour"
+ILL = os.path.join(os.path.dirname(os.path.abspath(__file__)), "svg_flat")  # v2: flat colour, no offset layer
 LOGO = f"{PF}/01_Brand/Logos/PNG_Transparent/gyaan-garden-logo-horizontal-transparent.png"
 ICON = f"{PF}/01_Brand/Icons"
 DG, MU, CR = "#2F5D3A", "#D9A441", "#F5EFE0"

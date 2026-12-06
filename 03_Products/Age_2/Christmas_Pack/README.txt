@@ -1,12 +1,12 @@
-CHRISTMAS ACTIVITY PACK (Gyaan Garden | Age 2 Years) – current: v1, 5 Dec 2026
+CHRISTMAS ACTIVITY PACK (Gyaan Garden | Age 2 Years) – current: v2, 6 Dec 2026
 
-CURRENT FILES (v1 – APPROVED, ready for sale)
+CURRENT FILES (v2 – QC done, waiting for test print + Pankaj approval; see QC_Report_Christmas_Pack_v2.md)
 Final_PDFs/  – only the current version is kept here
-  gg-christmas-activity-pack-age2-a4-v1.pdf      22 pages, A4 portrait
-  gg-christmas-activity-pack-age2-letter-v1.pdf  22 pages, US Letter portrait
-  gg-christmas-activity-pack-v1.zip              both PDFs, for store delivery
-Audit report: Audit_Report_Christmas_Pack_v1.md
-Free sample: 03_Products/Freebies/Christmas_Pack_Sample/ (v1, 7 pages, FREE SAMPLE corner ribbon:
+  gg-christmas-activity-pack-age2-a4-v2.pdf      22 pages, A4 portrait
+  gg-christmas-activity-pack-age2-letter-v2.pdf  22 pages, US Letter portrait
+  gg-christmas-activity-pack-v2.zip              both PDFs, for store delivery
+QC report: QC_Report_Christmas_Pack_v2.md (Master QC, 251 checks) · v1 audit: Audit_Report_Christmas_Pack_v1.md
+Free sample: 03_Products/Freebies/Christmas_Pack_Sample/ (v2, 7 pages, FREE SAMPLE corner ribbon:
   cover, welcome + "in the full pack", Trace the Star, Colour the Tree, Dot the Balls, Count the Gifts, terms)
 
 PAGE ORDER (one objective per page)
@@ -33,8 +33,11 @@ Design: master instruction palette (Deep Green #2F5D3A, Mustard #D9A441 accents 
 
 VERSION HISTORY
 v1 (5 Dec 2026): first release, 3 QC rounds (see audit report) – APPROVED by Pankaj on 5 Dec 2026.
+v2 (6 Dec 2026): Pankaj found colour outside the outline on p19. Offset colour layer removed from all
+    illustrations, snowman hat sage; 300 dpi QC fixed p18 ball loop vs cut circle, p19 hat leaves vs cut box,
+    Letter cover footer too close to the edge. v1 files in 99_Archive/Christmas_Pack_Final_PDFs_v1_2026-12-06/.
 
 MARKETING
 Listing images: 02_Marketing/Etsy/Christmas_Pack/ (7 PNG, 2000 px) · 02_Marketing/Website/Christmas_Pack/ (WebP/JPG, 1200 px)
 Listing text: 02_Marketing/Website/Christmas_Pack/Listing_Text.md (Instamojo, incl. SEO) · 02_Marketing/Etsy/Christmas_Pack/Listing_Text.md
-Free sample zip (for an Instamojo free product): 03_Products/Freebies/Christmas_Pack_Sample/gg-christmas-activity-pack-free-sample-v1.zip
+Free sample zip (for an Instamojo free product): 03_Products/Freebies/Christmas_Pack_Sample/gg-christmas-activity-pack-free-sample-v2.zip

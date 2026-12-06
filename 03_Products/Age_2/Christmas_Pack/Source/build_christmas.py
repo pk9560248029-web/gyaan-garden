@@ -36,9 +36,26 @@ SPOT = "#8A8A8A"
 
 lane, tag, panel, txt = BC.lane, BC.tag, BC.panel, BC.txt
 
+# v2: the offset colour layer is capped at MAX_OFFSET_MM so big pictures don't look like the colour
+# runs outside the outline; cut & paste pieces get no offset at all (they must match their spots).
+MAX_OFFSET_MM = 0.0   # v2: no offset colour layer anywhere (looked like colour outside the line)
+_place = G.place
 
-def pic(name, cx, cy, size, outline=False, line_mm=1.0):
-    return G.place(name, cx, cy, size, line_mm=line_mm, outline=outline)
+
+def _capped_place(name, cx, cy, size, line_mm=1.0, outline=False, flip=False, offset=True):
+    base = G.OFFSET
+    G.OFFSET = min(base, MAX_OFFSET_MM / (size / 100.0)) if offset else 0
+    try:
+        return _place(name, cx, cy, size, line_mm=line_mm, outline=outline, flip=flip)
+    finally:
+        G.OFFSET = base
+
+
+G.place = _capped_place
+
+
+def pic(name, cx, cy, size, outline=False, line_mm=1.0, offset=True):
+    return G.place(name, cx, cy, size, line_mm=line_mm, outline=outline, offset=offset)
 
 
 def poly(verts):
@@ -280,11 +297,11 @@ def paste_star():
     out += cut_line(140)
     pieces = [("star", 30, 38), ("bauble", 76, 30), ("bauble", 120, 30), ("bauble", 164, 30)]
     for name, cx, s in pieces:
-        out += pic(name, cx, 166, s)
+        out += pic(name, cx, 166, s, offset=False)
         if name == "star":
             out += f'<path d="{d_of(star_verts(cx, 167.5, 20, 9.5))}" fill="none" stroke="{CUT}" stroke-width="0.7" stroke-dasharray="3 2" stroke-linejoin="round"/>'
         else:
-            out += f'<circle cx="{cx}" cy="{167.5}" r="{13}" fill="none" stroke="{CUT}" stroke-width="0.7" stroke-dasharray="3 2"/>'
+            out += f'<circle cx="{cx}" cy="{165.7}" r="{14.5}" fill="none" stroke="{CUT}" stroke-width="0.7" stroke-dasharray="3 2"/>'
     return out
 
 
@@ -308,8 +325,8 @@ def paste_snowman():
     out += cut_line(136)
     # pieces (same size as the spots)
     hs, ss = 100 * hk, 100 * sk
-    out += pic("top_hat", 60, 164, hs) + cut_rect(60 - 26, 140, 52, 44)
-    out += pic("scarf", 128, 155, ss) + cut_rect(128 - 26, 140, 52, 44)
+    out += pic("top_hat", 60, 170.7, hs, offset=False) + cut_rect(60 - 26, 140, 52, 50)
+    out += pic("scarf", 128, 158, ss, offset=False) + cut_rect(128 - 26, 140, 52, 50)
     return out
 
 
@@ -494,7 +511,7 @@ def cover_html(size, free=False):
  <div style="width:22mm;height:0.8mm;background:{MU};margin:5mm auto 0;border-radius:1mm"></div>
 </div>
 <div style="flex:1;display:flex;align-items:center;justify-content:center">
- <svg viewBox="0 0 200 170" style="width:186mm;height:158mm">{sheets}
+ <svg viewBox="0 0 200 170" style="width:{186 if size == "a4" else 165}mm;height:{158 if size == "a4" else 140}mm">{sheets}
  {G.place("ankur", 24, 146, 36)}{G.place("xmas_tree", 180, 138, 42)}{G.place("gift", 152, 154, 22)}</svg></div>
 <div style="text-align:center;margin-bottom:5mm">{b}</div>
 <div style="text-align:center;font-weight:600;font-size:10.5pt;color:{DG}">

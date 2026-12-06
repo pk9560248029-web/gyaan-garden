@@ -8,7 +8,7 @@ Admin: Instamojo → Products → product 7665680
 | Field | Value |
 |---|---|
 | Type | Digital File |
-| File to upload | `gg-christmas-activity-pack-v1.zip` (A4 + US Letter PDFs) |
+| File to upload | `gg-christmas-activity-pack-v2.zip` (A4 + US Letter PDFs). v1 zip is live now; replace it with v2 after Pankaj approves v2 |
 | Selling price | **₹79** (confirmed by Pankaj, 5 Dec 2026) |
 | MRP | Do not show a crossed-out MRP unless the pack really sold at that price |
 | Quantity | Unlimited |

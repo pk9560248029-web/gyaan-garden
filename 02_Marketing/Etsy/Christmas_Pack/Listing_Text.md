@@ -4,7 +4,7 @@
 | Field | Value |
 |---|---|
 | Type | Digital, instant download |
-| Files | `gg-christmas-activity-pack-age2-a4-v1.pdf` + `gg-christmas-activity-pack-age2-letter-v1.pdf` (upload both PDFs, not the zip) |
+| Files | `gg-christmas-activity-pack-age2-a4-v2.pdf` + `gg-christmas-activity-pack-age2-letter-v2.pdf` (upload both PDFs, not the zip) |
 | Price | USD 3.49 suggested (Pricing Guide: small packs USD 2.49–3.49) |
 | Images | 7 PNG images 2000×2000, in order 01 → 07 |
 | Who made it | I did · A finished product · Made 2026 |

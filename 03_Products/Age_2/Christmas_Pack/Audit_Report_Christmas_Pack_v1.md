@@ -106,3 +106,13 @@ the cheeks on the cut & paste snowman are coloured (p19, a coloured page).
 
 ## Final status
 **APPROVED – Ready for commercial sale.** Pankaj approved it on 5 Dec 2026 after the third QC.
+
+
+## v2 (6 Dec 2026) – Pankaj's page 19 report
+Pankaj saw colour flowing outside the outline on page 19 and asked how the QC was done. Honest answer: earlier
+rounds looked at whole pages at 50–90 dpi, and the offset colour layer of the Garden Friends style was treated as
+style. At print size it looks like colour outside the line, so it is now removed from the whole pack.
+After that, every page of A4 and Letter was rendered at 300 dpi and checked in half-page crops. Three more issues
+were found and fixed (p18 ball loop touching the cut circle, p19 hat leaves crossing the cut box, Letter cover footer
+~6 mm from the edge). Full results: QC_Report_Christmas_Pack_v2.md (Master QC Report template).
+Status v2: not APPROVED yet; waiting for the test print and Pankaj's approval.

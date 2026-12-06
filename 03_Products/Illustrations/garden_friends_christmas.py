@@ -89,7 +89,7 @@ def bell():
 def snowman():
     parts = [(C(50, 70, 24), "white"), (C(50, 36, 16), "white"),
              (P("M34 46 Q50 54 66 46 L66 53 Q50 61 34 53 Z"), "mustard"), (R(56, 50, 8, 15, 2.5), "mustard"),
-             (R(33, 20, 34, 6, 3), "green"), (R(39, 6, 22, 16, 2), "green")]
+             (R(33, 20, 34, 6, 3), "sage"), (R(39, 6, 22, 16, 2), "sage")]
     parts += sprout(50, 6, 0.75)
     det = face(50, 34, 10, 0.9) + ''.join(f'<circle cx="50" cy="{y}" r="2.4" fill="{DG}"/>' for y in (66, 76, 86))
     return parts, det
@@ -103,7 +103,7 @@ def snowman_plain():
 
 
 def top_hat():
-    parts = [(R(14, 62, 72, 14, 6), "green"), (R(26, 20, 48, 46, 4), "green"), (R(26, 50, 48, 9), "mustard")]
+    parts = [(R(14, 62, 72, 14, 6), "sage"), (R(26, 20, 48, 46, 4), "sage"), (R(26, 50, 48, 9), "mustard")]
     parts += sprout(50, 20, 1.2)
     return parts, ""
 
