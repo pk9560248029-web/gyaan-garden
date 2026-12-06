@@ -8,7 +8,7 @@ Last checked: 5 Dec 2026. Everything below is live. If Instamojo is reset or the
 | Product | Price | Page |
 |---|---|---|
 | Pre-Writing Lines (Age 2) | ₹99 (MRP ₹299) | /product/pre-writing-lines-tracing-workbook-age-2/ |
-| Christmas Activity Pack (Age 2) | ₹79 | /product/christmas-activity-pack-toddlers-age-2/ |
+| Christmas Activity Pack (Age 2) | ₹49 (was ₹79 until 6 Dec 2026; Pankaj to change on Instamojo) | /product/christmas-activity-pack-toddlers-age-2/ |
 
 New products: upload images one at a time (or check the order after uploading): several at once finish in random order.
 

@@ -6,7 +6,7 @@ Last updated: 5 Dec 2026. Prices include everything the buyer pays on our store 
 | Product | Store | MRP / list price | Selling price | Notes |
 |---|---|---|---|---|
 | Pre-Writing Lines (Age 2, 53 pages) | Instamojo (India) | ₹299 | **₹99** (67% off) | Launch price |
-| Christmas Activity Pack (Age 2, 22 pages) | Instamojo (India) | — | **₹79** | Festival pack, no crossed-out MRP |
+| Christmas Activity Pack (Age 2, 22 pages) | Instamojo (India) | — | **₹49** | Festival pack, no crossed-out MRP. Set by Pankaj 6 Dec 2026 (launched at ₹79 on 5 Dec) |
 | Pre-Writing Lines | Etsy (international) | — | **USD 4.99** | Draft, shop not open yet |
 
 ## How we set prices

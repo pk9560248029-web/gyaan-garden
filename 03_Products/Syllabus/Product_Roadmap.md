@@ -21,7 +21,7 @@ Status: Idea → Building → Audit → **Approved** → **On sale**. A pack mov
 Seasonal (area 29), start 3–4 weeks before:
 | Festival | Approx. date | Start building | Status |
 |---|---|---|---|
-| Christmas | 25 Dec | late Nov | **On sale** v1 (Instamojo, 5 Dec 2026, ₹79). **v2 built** 6 Dec 2026 (colour-bleed fix, Master QC report: waiting for test print + Pankaj approval, then replace the Instamojo file with the v2 zip), `03_Products/Age_2/Christmas_Pack/` (22 pages, A4 + Letter; free sample in `Freebies/Christmas_Pack_Sample/`, not listed yet). To do: test print, test purchase |
+| Christmas | 25 Dec | late Nov | **On sale** v1 (Instamojo, 5 Dec 2026; price ₹49 from 6 Dec, launched at ₹79). **v2 built** 6 Dec 2026 (colour-bleed fix, Master QC report: waiting for test print + Pankaj approval, then replace the Instamojo file with the v2 zip), `03_Products/Age_2/Christmas_Pack/` (22 pages, A4 + Letter; free sample in `Freebies/Christmas_Pack_Sample/`, not listed yet). To do: test print, test purchase |
 | Holi | Mar | Feb | Idea |
 | Raksha Bandhan | Aug | Jul | Idea |
 | Janmashtami | Aug/Sep | Aug | Idea |

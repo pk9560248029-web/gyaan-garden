@@ -286,7 +286,7 @@ Decision rule: any **Fail** in a critical check, or any Pending item, means the 
 |---|---|---|---|
 | 13.01 | Product name optimized for search | Pass | SEO title in Website/Christmas_Pack/Listing_Text.md |
 | 13.02 | Product description finalized | Pass |  |
-| 13.03 | Correct selling price configured | Pending | Pending (Pankaj): v1 is live at ₹79 (5 Dec); Pankaj also said ₹49 in this thread, confirm which |
+| 13.03 | Correct selling price configured | Pending | Pending (Pankaj): price is ₹49 (Pankaj, 6 Dec); change it on Instamojo (was ₹79) |
 | 13.04 | Product category selected | Pending | Pending (Pankaj): choose on Instamojo |
 | 13.05 | Relevant search keywords included | Pass |  |
 | 13.06 | Product preview images ready | Pass | 7 listing images regenerated from v2 (Etsy PNG + Website JPG/WebP) |
